@@ -582,6 +582,8 @@
     '<div class="kh-budget"><div class="kh-budget-h"><b>Gifts by budget</b><div class="kh-bud-chips">' + BUD.map(function (b, i) { return '<button type="button" class="kh-tab" data-kh-bud="' + b[0] + '" aria-selected="' + (i ? 'false' : 'true') + '">' + b[1] + '</button>'; }).join('') + '</div></div>' +
     '<div class="kh-track" id="kh-bud-track"></div></div></div></section>';
 
+  X.ugc = '<section class="kh-sec" id="kh-ugc" aria-label="Shoppable reels" style="padding-top:22px"><div class="kh-in"><div id="kh-ugc-slot"></div></div></section>';
+
   // FAQ
   var FAQ = [
     ['Is Vinod cookware induction friendly?', 'Products marked "Induction Friendly" in their name, including Platinum Triply, most Hard Anodised and many cast iron pieces, work on induction as well as gas. Every product page says whether it is induction friendly.'],
@@ -615,7 +617,7 @@
   var hero = own(/__slideshow_/), marquee = own(/__marquee_/), matCards = own(/__category_cards_/), news = [].slice.call(main.children).filter(function (s) { return /__new_launch_home_/.test(s.id || ''); });
   var bestOld = news.filter(function (s) { return /bestseller/i.test(s.textContent.slice(0, 400)); })[0], newArr = news.filter(function (s) { return s !== bestOld; })[0];
   var collage = own(/__collage_/), reviews = own(/__premium_reviews_/), insta = [].slice.call(main.children).filter(function (s) { return s.querySelector && s.querySelector('[id*="instafeed"]'); })[0];
-  var ORDER = [hero, marquee, 'cats', 'best', newArr, 'needs', 'why', 'ranges', 'sets', 'proof', 'gift', insta, collage, 'faq', 'sign'];
+  var ORDER = [hero, marquee, 'cats', 'best', newArr, 'needs', 'why', 'ranges', 'sets', 'proof', 'gift', 'ugc', insta, collage, 'faq', 'sign'];
   [matCards, bestOld, reviews].forEach(function (s) { if (s) s.classList.add('kh-hide'); });
   var anchor = hero || main.firstElementChild;
   main.insertBefore(wrap, anchor);

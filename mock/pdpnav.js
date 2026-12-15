@@ -37,7 +37,7 @@
     ['Overview', function () { return first('media-gallery') && first('media-gallery').closest('.shopify-section'); }],
     ['Sets', function () { return sec('section-related-by-tag-wrapper'); }],
     ['Details', function () { return sec('section-product-tabs-wrapper'); }],
-    ['Videos', function () { return sec('section-product-videos-wrapper'); }],
+    ['Reels', function () { return first('#vinod-reels'); }],
     ['Reviews', function () { var r = first('.jdgm-review-widget, #judgeme_product_reviews'); return r && (r.closest('.shopify-section') || r); }],
     ['You may also like', function () { return sec('section-new-launch-home-wrapper'); }]
   ];
