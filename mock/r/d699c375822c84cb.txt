@@ -1,0 +1,1166 @@
+<section id="shopify-section-template--28495274442905__main" class="shopify-section section"><product-info
+  id="MainProduct-template--28495274442905__main"
+  class="section-template--28495274442905__main-padding gradient color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94"
+  data-section="template--28495274442905__main"
+  data-product-id="15551428690073"
+  data-update-url="true"
+  data-url="/products/test-pressurecooker"
+  
+>
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/section-main-product.css?v=64882252043147398021787225345" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-accordion.css?v=7971072480289620591785320755" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-price.css?v=47596247576480123001785320753" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-slider.css?v=14039311878856620671785320756" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-rating.css?v=179577762467860590411785320755" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-deferred-media.css?v=14096082462203297471785320755" rel="stylesheet" type="text/css" media="all" />
+
+  
+    <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-product-variant-picker.css?v=101198305663325844211785320754" rel="stylesheet" type="text/css" media="all" />
+    <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-swatch-input.css?v=61683592951238328641785320753" rel="stylesheet" type="text/css" media="all" />
+    <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-swatch.css?v=6811383713633888781785320753" rel="stylesheet" type="text/css" media="all" />
+  
+<style data-shopify>.section-template--28495274442905__main-padding {
+      padding-top: 27px;
+      padding-bottom: 27px;
+    }
+
+    @media screen and (min-width: 750px) {
+      .section-template--28495274442905__main-padding {
+        padding-top: 36px;
+        padding-bottom: 36px;
+      }
+    }</style><style data-shopify>.magic-buy-btn__parent {
+        display: none !important;
+      }</style><script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-info.js?v=16203316012296685121785320754" defer="defer"></script>
+  <script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-form.js?v=16477139885528072191785320754" defer="defer"></script>
+
+  <div class="page-width">
+    <div class="product product--medium product--left product--thumbnail_slider product--mobile-show grid grid--1-col grid--2-col-tablet">
+      <div class="grid__item product__media-wrapper">
+        
+<media-gallery
+  id="MediaGallery-template--28495274442905__main"
+  role="region"
+  
+    class="product__column-sticky"
+  
+  aria-label="Gallery Viewer"
+  data-desktop-layout="thumbnail_slider"
+  data-autoplay="true"
+  data-speed="3"
+>
+  <div id="GalleryStatus-template--28495274442905__main" class="visually-hidden" role="status"></div>
+  <slider-component id="GalleryViewer-template--28495274442905__main" class="slider-mobile-gutter">
+    <a class="skip-to-content-link button visually-hidden quick-add-hidden" href="#ProductInfo-template--28495274442905__main">
+      Skip to product information
+    </a>
+    <ul
+      id="Slider-Gallery-template--28495274442905__main"
+      class="product__media-list contains-media grid grid--peek list-unstyled slider slider--mobile"
+      role="list"
+    ><li
+          id="Slide-template--28495274442905__main-31680997785753"
+          class="product__media-item grid__item slider__slide is-active scroll-trigger animate--fade-in"
+          data-media-id="template--28495274442905__main-31680997785753"
+        >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--28495274442905__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1946" alt="Vinod Platinum Plus Outer Lid Pressure Cooker" srcset="https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=1946 1946w" width="1946" height="1946" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="31680997785753"
+    >
+      <span class="visually-hidden">
+        Open media 1 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+        </li>
+          
+<li
+            id="Slide-template--28495274442905__main-36344810569881"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--28495274442905__main-36344810569881"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--28495274442905__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1946" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Full Product View with Size Variants | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="36344810569881"
+    >
+      <span class="visually-hidden">
+        Open media 2 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li>
+<li
+            id="Slide-template--28495274442905__main-36344810668185"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--28495274442905__main-36344810668185"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--28495274442905__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1946" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Triply Stainless Steel Body and Lid Detail | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="36344810668185"
+    >
+      <span class="visually-hidden">
+        Open media 3 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li>
+<li
+            id="Slide-template--28495274442905__main-36344810700953"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--28495274442905__main-36344810700953"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--28495274442905__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1946" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Safety Valve and Whistle Close Up | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="36344810700953"
+    >
+      <span class="visually-hidden">
+        Open media 4 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li>
+<li
+            id="Slide-template--28495274442905__main-36344810635417"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--28495274442905__main-36344810635417"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--28495274442905__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1946" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Induction Friendly SAS Base Detail | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="36344810635417"
+    >
+      <span class="visually-hidden">
+        Open media 5 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li></ul>
+    <div class="slider-buttons quick-add-hidden small-hide">
+      <button
+        type="button"
+        class="slider-button slider-button--prev"
+        name="previous"
+        aria-label="Slide left"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+      <div class="slider-counter caption">
+        <span class="slider-counter--current">1</span>
+        <span aria-hidden="true"> / </span>
+        <span class="visually-hidden">of</span>
+        <span class="slider-counter--total">5</span>
+      </div>
+      <button
+        type="button"
+        class="slider-button slider-button--next"
+        name="next"
+        aria-label="Slide right"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </div>
+  </slider-component><slider-component
+      id="GalleryThumbnails-template--28495274442905__main"
+      class="thumbnail-slider slider-mobile-gutter quick-add-hidden"
+    >
+      <button
+        type="button"
+        class="slider-button slider-button--prev"
+        name="previous"
+        aria-label="Slide left"
+        aria-controls="GalleryThumbnails-template--28495274442905__main"
+        data-step="3"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+      <ul
+        id="Slider-Thumbnails-template--28495274442905__main"
+        class="thumbnail-list list-unstyled slider slider--mobile slider--tablet-up"
+      ><li
+            id="Slide-Thumbnails-template--28495274442905__main-0"
+            class="thumbnail-list__item slider__slide thumbnail-list_item--variant"
+            data-target="template--28495274442905__main-31680997785753"
+            data-media-position="1"
+          ><button
+              class="thumbnail global-media-settings global-media-settings--no-shadow"
+              aria-label="Load image 1 in gallery view"
+              aria-current="true"
+              aria-controls="GalleryViewer-template--28495274442905__main"
+              aria-describedby="Thumbnail-template--28495274442905__main-0"
+            >
+              <img src="https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=416" alt="Vinod Platinum Plus Outer Lid Pressure Cooker" srcset="https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--28495274442905__main-0">
+            </button>
+          </li><li
+              id="Slide-Thumbnails-template--28495274442905__main-2"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--28495274442905__main-36344810569881"
+              data-media-position="2"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 2 in gallery view"
+                
+                aria-controls="GalleryViewer-template--28495274442905__main"
+                aria-describedby="Thumbnail-template--28495274442905__main-2
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=416" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Full Product View with Size Variants | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--28495274442905__main-2
+">
+              </button>
+            </li><li
+              id="Slide-Thumbnails-template--28495274442905__main-3"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--28495274442905__main-36344810668185"
+              data-media-position="3"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 3 in gallery view"
+                
+                aria-controls="GalleryViewer-template--28495274442905__main"
+                aria-describedby="Thumbnail-template--28495274442905__main-3
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=416" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Triply Stainless Steel Body and Lid Detail | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--28495274442905__main-3
+">
+              </button>
+            </li><li
+              id="Slide-Thumbnails-template--28495274442905__main-4"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--28495274442905__main-36344810700953"
+              data-media-position="4"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 4 in gallery view"
+                
+                aria-controls="GalleryViewer-template--28495274442905__main"
+                aria-describedby="Thumbnail-template--28495274442905__main-4
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=416" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Safety Valve and Whistle Close Up | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--28495274442905__main-4
+">
+              </button>
+            </li><li
+              id="Slide-Thumbnails-template--28495274442905__main-5"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--28495274442905__main-36344810635417"
+              data-media-position="5"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 5 in gallery view"
+                
+                aria-controls="GalleryViewer-template--28495274442905__main"
+                aria-describedby="Thumbnail-template--28495274442905__main-5
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=416" alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Induction Friendly SAS Base Detail | Vinod Cookware India" srcset="https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--28495274442905__main-5
+">
+              </button>
+            </li></ul>
+      <button
+        type="button"
+        class="slider-button slider-button--next"
+        name="next"
+        aria-label="Slide right"
+        aria-controls="GalleryThumbnails-template--28495274442905__main"
+        data-step="3"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </slider-component></media-gallery>
+
+      </div>
+      <div class="product__info-wrapper grid__item scroll-trigger animate--slide-in">
+        <section
+          id="ProductInfo-template--28495274442905__main"
+          class="product__info-container product__column-sticky"
+        ><div class="product__title" >
+                  <h1>test-pressurecooker</h1>
+                  <a href="/products/test-pressurecooker" class="product__title">
+                    <h2 class="h1">
+                      test-pressurecooker
+                    </h2>
+                  </a>
+                </div><div id="shopify-block-AM2xhZFpPQ3pwKzlzQ__judge_me_reviews_preview_badge_RRGUWz" class="shopify-block shopify-app-block">
+
+  <div class='jdgm-widget jdgm-preview-badge'
+      data-id='15551428690073'
+      data-template='manual-installation'>
+    <div style='display:none' class='jdgm-prev-badge' data-average-rating='5.00' data-number-of-reviews='1' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='5.00' tabindex='0' aria-label='5.00 stars' role='button'> <span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span> </span> <span class='jdgm-prev-badge__text'> 5.0 / 5 · 1 review </span> </div>
+  </div>
+
+  
+
+
+
+</div>
+<div
+                    class="product_note product__text inline-richtext"
+                    
+                  ><div class="metafield-rich_text_field"><p><strong>Everyday confidence · Platinum Series</strong></p></div></div><p
+                  class="product__sku"
+                  id="Sku-template--28495274442905__main"
+                  role="status"
+                  
+                >
+                  <span>SKU:</span>test4</p><div id="price-template--28495274442905__main" role="status" >
+<div
+    class="
+      price price--large price--sold-out price--on-sale price--show-badge"
+  >
+    <div class="price__container"><div class="price__regular"><span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span class="price-item price-item--regular">
+            <span class='money'>₹4,879.00</span>
+          </span></div>
+      <div class="price__sale">
+          <span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span>
+            <s class="price-item price-item--regular">
+              
+                <span class='money'>₹5,740.00</span>
+              
+            </s>
+          </span><span class="visually-hidden visually-hidden--inline">Sale price</span>
+        <span class="price-item price-item--sale price-item--last">
+          <span class='money'>₹4,879.00</span>
+        </span>
+      </div></div>
+      <span class="badge price__badge-sale color-scheme-4">
+        SAVE <span class='money'>₹861.00</span>
+      </span>
+
+      <span class="badge price__badge-sold-out color-scheme-3">
+        Sold out
+      </span></div>
+
+</div><div class="product__tax caption rte">Taxes included.
+<a href="/policies/shipping-policy">Shipping</a> calculated at checkout.
+</div><div ><form method="post" action="/cart/add" id="product-form-installment-template--28495274442905__main" accept-charset="UTF-8" class="installment caption-large" enctype="multipart/form-data"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="68203191959705">
+                    
+<input type="hidden" name="product-id" value="15551428690073" /><input type="hidden" name="section-id" value="template--28495274442905__main" /></form></div>
+<variant-selects
+    id="variant-selects-template--28495274442905__main"
+    data-section="template--28495274442905__main"
+    
+  ><fieldset class="js product-form__input product-form__input--pill">
+          <legend class="form__label">Size</legend>
+          
+
+<input
+      type="radio"
+      id="template--28495274442905__main-1-0"
+      name="Size-1
+"
+      value="1.5 L"
+      form="product-form-template--28495274442905__main"
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="15774650433689"
+    >
+    <label for="template--28495274442905__main-1-0">
+      1.5 L<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--28495274442905__main-1-1"
+      name="Size-1
+"
+      value="3 L"
+      form="product-form-template--28495274442905__main"
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="15774650466457"
+    >
+    <label for="template--28495274442905__main-1-1">
+      3 L<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--28495274442905__main-1-2"
+      name="Size-1
+"
+      value="5 L"
+      form="product-form-template--28495274442905__main"
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="15774650499225"
+    >
+    <label for="template--28495274442905__main-1-2">
+      5 L<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--28495274442905__main-1-3"
+      name="Size-1
+"
+      value="7 L"
+      form="product-form-template--28495274442905__main"
+      
+        checked
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="15774650531993"
+    >
+    <label for="template--28495274442905__main-1-3">
+      7 L<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+        </fieldset><script type="application/json" data-selected-variant>
+      {"id":68203191959705,"title":"7 L","option1":"7 L","option2":null,"option3":null,"sku":"test4","requires_shipping":true,"taxable":true,"featured_image":{"id":39302337134745,"product_id":15551428690073,"position":1,"created_at":"2024-08-28T10:51:49+05:30","updated_at":"2025-08-02T14:59:27+05:30","alt":"Vinod Platinum Plus Outer Lid Pressure Cooker","width":3000,"height":3000,"src":"\/\/vinodcookware.com\/cdn\/shop\/files\/PSP01880.jpg?v=1754126967","variant_ids":[68203191861401,68203191894169,68203191926937,68203191959705]},"available":false,"name":"test-pressurecooker - 7 L","public_title":"7 L","options":["7 L"],"price":487900,"weight":0,"compare_at_price":574000,"inventory_management":"shopify","barcode":"8904407608154","featured_media":{"alt":"Vinod Platinum Plus Outer Lid Pressure Cooker","id":31680997785753,"position":1,"preview_image":{"aspect_ratio":1.0,"height":3000,"width":3000,"src":"\/\/vinodcookware.com\/cdn\/shop\/files\/PSP01880.jpg?v=1754126967"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}
+    </script>
+  </variant-selects>
+
+
+  
+
+  
+
+  
+
+  
+
+
+
+<div
+                  id="Quantity-Form-template--28495274442905__main"
+                  class="product-form__input product-form__quantity"
+                  
+                >
+                  
+                  
+
+                  <span class="visually-hidden" id="quantity-label-template--28495274442905__main">Quantity</span>
+                  <label
+                    class="quantity__label form__label"
+                    for="Quantity-template--28495274442905__main"
+                    aria-labelledby="quantity-label-template--28495274442905__main"
+                  >
+                    <span aria-hidden="true">Quantity</span>
+                    <span class="quantity__rules-cart hidden" aria-hidden="true">
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<span
+                        >(<span class="quantity-cart">0</span> in cart)</span
+                      >
+                    </span>
+                  </label>
+                  <div class="price-per-item__container">
+                    <quantity-input class="quantity" data-url="/products/test-pressurecooker" data-section="template--28495274442905__main">
+                      <button class="quantity__button" name="minus" type="button">
+                        <span class="visually-hidden">Decrease quantity for test-pressurecooker</span>
+                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-minus" viewBox="0 0 10 2"><path fill="currentColor" fill-rule="evenodd" d="M.5 1C.5.7.7.5 1 .5h8a.5.5 0 1 1 0 1H1A.5.5 0 0 1 .5 1" clip-rule="evenodd"/></svg>
+</span>
+                      </button>
+                      <input
+                        class="quantity__input"
+                        type="number"
+                        name="quantity"
+                        id="Quantity-template--28495274442905__main"
+                        data-cart-quantity="0"
+                        data-min="1"
+                        min="1"
+                        
+                        step="1"
+                        value="1"
+                        form="product-form-template--28495274442905__main"
+                      >
+                      <button class="quantity__button" name="plus" type="button">
+                        <span class="visually-hidden">Increase quantity for test-pressurecooker</span>
+                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 10 10"><path fill="currentColor" fill-rule="evenodd" d="M1 4.51a.5.5 0 0 0 0 1h3.5l.01 3.5a.5.5 0 0 0 1-.01V5.5l3.5-.01a.5.5 0 0 0-.01-1H5.5L5.49.99a.5.5 0 0 0-1 .01v3.5l-3.5.01z" clip-rule="evenodd"/></svg>
+</span>
+                      </button>
+                    </quantity-input></div>
+                  <div class="quantity__rules caption" id="Quantity-Rules-template--28495274442905__main"></div></div>
+<div ><product-form
+      class="product-form"
+      data-hide-errors="false"
+      data-section-id="template--28495274442905__main"
+    >
+      <div class="product-form__error-message-wrapper" role="alert" hidden>
+        <span class="svg-wrapper"><svg class="icon icon-error" viewBox="0 0 13 13"><circle cx="6.5" cy="6.5" r="5.5" stroke="#fff" stroke-width="2"/><circle cx="6.5" cy="6.5" r="5.5" fill="#EB001B" stroke="#EB001B" stroke-width=".7"/><path fill="#fff" d="m5.874 3.528.1 4.044h1.053l.1-4.044zm.627 6.133c.38 0 .68-.288.68-.656s-.3-.656-.68-.656-.681.288-.681.656.3.656.68.656"/><path fill="#fff" stroke="#EB001B" stroke-width=".7" d="M5.874 3.178h-.359l.01.359.1 4.044.008.341h1.736l.008-.341.1-4.044.01-.359H5.873Zm.627 6.833c.56 0 1.03-.432 1.03-1.006s-.47-1.006-1.03-1.006-1.031.432-1.031 1.006.47 1.006 1.03 1.006Z"/></svg>
+</span>
+        <span class="product-form__error-message"></span>
+      </div><form method="post" action="/cart/add" id="product-form-template--28495274442905__main" accept-charset="UTF-8" class="form" enctype="multipart/form-data" novalidate="novalidate" data-type="add-to-cart-form"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input
+          type="hidden"
+          name="id"
+          value="68203191959705"
+          
+            disabled
+          
+          class="product-variant-id"
+        ><div class="product-form__buttons"><button
+            id="ProductSubmitButton-template--28495274442905__main"
+            type="submit"
+            name="add"
+            class="product-form__submit button button--full-width button--secondary"
+            
+              disabled
+            
+          >
+            <span>Sold out
+</span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+</button><div data-shopify="payment-button" class="shopify-payment-button">  </div>
+</div><input type="hidden" name="product-id" value="15551428690073" /><input type="hidden" name="section-id" value="template--28495274442905__main" /></form></product-form><link href="https://vinodcookware.com/cdn/shop/t/27/assets/notify-me.css?v=59473225234512561301796276920" rel="stylesheet" type="text/css" media="all" />
+
+  <notify-me
+    class="notify-me"
+    data-section-id="template--28495274442905__main"
+    data-product-id="15551428690073"
+    data-variant-id="68203191959705"
+    data-product-title="test-pressurecooker"
+    data-success-message="Thanks for subscribing the WhatsApp notification"
+    data-phone-required-message="Please provide the phone number"
+  >
+    <div class="notify-me__content">
+      <h2 class="notify-me__title">Out of stock</h2>
+      <p class="notify-me__description">We will notify you once product becomes available.</p>
+    </div>
+    <div class="notify-me__field">
+      <select class="notify-me__country" aria-label="Country code">
+        <option data-countryCode="GB" value="44">UK (+44)</option>
+        <option data-countryCode="US" value="1">USA (+1)</option>
+        <option data-countryCode="DZ" value="213">Algeria (+213)</option>
+        <option data-countryCode="AD" value="376">Andorra (+376)</option>
+        <option data-countryCode="AO" value="244">Angola (+244)</option>
+        <option data-countryCode="AR" value="54">Argentina (+54)</option>
+        <option data-countryCode="AM" value="374">Armenia (+374)</option>
+        <option data-countryCode="AW" value="297">Aruba (+297)</option>
+        <option data-countryCode="AU" value="61">Australia (+61)</option>
+        <option data-countryCode="AT" value="43">Austria (+43)</option>
+        <option data-countryCode="AZ" value="994">Azerbaijan (+994)</option>
+        <option data-countryCode="BS" value="1242">Bahamas (+1242)</option>
+        <option data-countryCode="BH" value="973">Bahrain (+973)</option>
+        <option data-countryCode="BD" value="880">Bangladesh (+880)</option>
+        <option data-countryCode="BB" value="1246">Barbados (+1246)</option>
+        <option data-countryCode="BY" value="375">Belarus (+375)</option>
+        <option data-countryCode="BE" value="32">Belgium (+32)</option>
+        <option data-countryCode="BZ" value="501">Belize (+501)</option>
+        <option data-countryCode="BJ" value="229">Benin (+229)</option>
+        <option data-countryCode="BM" value="1441">Bermuda (+1441)</option>
+        <option data-countryCode="BT" value="975">Bhutan (+975)</option>
+        <option data-countryCode="BO" value="591">Bolivia (+591)</option>
+        <option data-countryCode="BA" value="387">Bosnia Herzegovina (+387)</option>
+        <option data-countryCode="BW" value="267">Botswana (+267)</option>
+        <option data-countryCode="BR" value="55">Brazil (+55)</option>
+        <option data-countryCode="BN" value="673">Brunei (+673)</option>
+        <option data-countryCode="BG" value="359">Bulgaria (+359)</option>
+        <option data-countryCode="BF" value="226">Burkina Faso (+226)</option>
+        <option data-countryCode="BI" value="257">Burundi (+257)</option>
+        <option data-countryCode="KH" value="855">Cambodia (+855)</option>
+        <option data-countryCode="CM" value="237">Cameroon (+237)</option>
+        <option data-countryCode="CA" value="1">Canada (+1)</option>
+        <option data-countryCode="CV" value="238">Cape Verde Islands (+238)</option>
+        <option data-countryCode="KY" value="1345">Cayman Islands (+1345)</option>
+        <option data-countryCode="CF" value="236">Central African Republic (+236)</option>
+        <option data-countryCode="CL" value="56">Chile (+56)</option>
+        <option data-countryCode="CN" value="86">China (+86)</option>
+        <option data-countryCode="CO" value="57">Colombia (+57)</option>
+        <option data-countryCode="KM" value="269">Comoros (+269)</option>
+        <option data-countryCode="CG" value="242">Congo (+242)</option>
+        <option data-countryCode="CK" value="682">Cook Islands (+682)</option>
+        <option data-countryCode="CR" value="506">Costa Rica (+506)</option>
+        <option data-countryCode="HR" value="385">Croatia (+385)</option>
+        <option data-countryCode="CU" value="53">Cuba (+53)</option>
+        <option data-countryCode="CY" value="90392">Cyprus North (+90392)</option>
+        <option data-countryCode="CY" value="357">Cyprus South (+357)</option>
+        <option data-countryCode="CZ" value="42">Czech Republic (+42)</option>
+        <option data-countryCode="DK" value="45">Denmark (+45)</option>
+        <option data-countryCode="DJ" value="253">Djibouti (+253)</option>
+        <option data-countryCode="DM" value="1809">Dominica (+1809)</option>
+        <option data-countryCode="DO" value="1809">Dominican Republic (+1809)</option>
+        <option data-countryCode="EC" value="593">Ecuador (+593)</option>
+        <option data-countryCode="EG" value="20">Egypt (+20)</option>
+        <option data-countryCode="SV" value="503">El Salvador (+503)</option>
+        <option data-countryCode="GQ" value="240">Equatorial Guinea (+240)</option>
+        <option data-countryCode="ER" value="291">Eritrea (+291)</option>
+        <option data-countryCode="EE" value="372">Estonia (+372)</option>
+        <option data-countryCode="ET" value="251">Ethiopia (+251)</option>
+        <option data-countryCode="FK" value="500">Falkland Islands (+500)</option>
+        <option data-countryCode="FO" value="298">Faroe Islands (+298)</option>
+        <option data-countryCode="FJ" value="679">Fiji (+679)</option>
+        <option data-countryCode="FI" value="358">Finland (+358)</option>
+        <option data-countryCode="FR" value="33">France (+33)</option>
+        <option data-countryCode="GF" value="594">French Guiana (+594)</option>
+        <option data-countryCode="PF" value="689">French Polynesia (+689)</option>
+        <option data-countryCode="GA" value="241">Gabon (+241)</option>
+        <option data-countryCode="GM" value="220">Gambia (+220)</option>
+        <option data-countryCode="GE" value="7880">Georgia (+7880)</option>
+        <option data-countryCode="DE" value="49">Germany (+49)</option>
+        <option data-countryCode="GH" value="233">Ghana (+233)</option>
+        <option data-countryCode="GI" value="350">Gibraltar (+350)</option>
+        <option data-countryCode="GR" value="30">Greece (+30)</option>
+        <option data-countryCode="GL" value="299">Greenland (+299)</option>
+        <option data-countryCode="GD" value="1473">Grenada (+1473)</option>
+        <option data-countryCode="GP" value="590">Guadeloupe (+590)</option>
+        <option data-countryCode="GU" value="671">Guam (+671)</option>
+        <option data-countryCode="GT" value="502">Guatemala (+502)</option>
+        <option data-countryCode="GN" value="224">Guinea (+224)</option>
+        <option data-countryCode="GW" value="245">Guinea - Bissau (+245)</option>
+        <option data-countryCode="GY" value="592">Guyana (+592)</option>
+        <option data-countryCode="HT" value="509">Haiti (+509)</option>
+        <option data-countryCode="HN" value="504">Honduras (+504)</option>
+        <option data-countryCode="HK" value="852">Hong Kong (+852)</option>
+        <option data-countryCode="HU" value="36">Hungary (+36)</option>
+        <option data-countryCode="IS" value="354">Iceland (+354)</option>
+        <option data-countryCode="IN" value="91" selected="selected">India (+91)</option>
+        <option data-countryCode="ID" value="62">Indonesia (+62)</option>
+        <option data-countryCode="IR" value="98">Iran (+98)</option>
+        <option data-countryCode="IQ" value="964">Iraq (+964)</option>
+        <option data-countryCode="IE" value="353">Ireland (+353)</option>
+        <option data-countryCode="IL" value="972">Israel (+972)</option>
+        <option data-countryCode="IT" value="39">Italy (+39)</option>
+        <option data-countryCode="JM" value="1876">Jamaica (+1876)</option>
+        <option data-countryCode="JP" value="81">Japan (+81)</option>
+        <option data-countryCode="JO" value="962">Jordan (+962)</option>
+        <option data-countryCode="KZ" value="7">Kazakhstan (+7)</option>
+        <option data-countryCode="KE" value="254">Kenya (+254)</option>
+        <option data-countryCode="KI" value="686">Kiribati (+686)</option>
+        <option data-countryCode="KP" value="850">Korea North (+850)</option>
+        <option data-countryCode="KR" value="82">Korea South (+82)</option>
+        <option data-countryCode="KW" value="965">Kuwait (+965)</option>
+        <option data-countryCode="KG" value="996">Kyrgyzstan (+996)</option>
+        <option data-countryCode="LA" value="856">Laos (+856)</option>
+        <option data-countryCode="LV" value="371">Latvia (+371)</option>
+        <option data-countryCode="LB" value="961">Lebanon (+961)</option>
+        <option data-countryCode="LS" value="266">Lesotho (+266)</option>
+        <option data-countryCode="LR" value="231">Liberia (+231)</option>
+        <option data-countryCode="LY" value="218">Libya (+218)</option>
+        <option data-countryCode="LI" value="417">Liechtenstein (+417)</option>
+        <option data-countryCode="LT" value="370">Lithuania (+370)</option>
+        <option data-countryCode="LU" value="352">Luxembourg (+352)</option>
+        <option data-countryCode="MO" value="853">Macao (+853)</option>
+        <option data-countryCode="MK" value="389">Macedonia (+389)</option>
+        <option data-countryCode="MG" value="261">Madagascar (+261)</option>
+        <option data-countryCode="MW" value="265">Malawi (+265)</option>
+        <option data-countryCode="MY" value="60">Malaysia (+60)</option>
+        <option data-countryCode="MV" value="960">Maldives (+960)</option>
+        <option data-countryCode="ML" value="223">Mali (+223)</option>
+        <option data-countryCode="MT" value="356">Malta (+356)</option>
+        <option data-countryCode="MH" value="692">Marshall Islands (+692)</option>
+        <option data-countryCode="MQ" value="596">Martinique (+596)</option>
+        <option data-countryCode="MR" value="222">Mauritania (+222)</option>
+        <option data-countryCode="YT" value="269">Mayotte (+269)</option>
+        <option data-countryCode="MX" value="52">Mexico (+52)</option>
+        <option data-countryCode="FM" value="691">Micronesia (+691)</option>
+        <option data-countryCode="MD" value="373">Moldova (+373)</option>
+        <option data-countryCode="MC" value="377">Monaco (+377)</option>
+        <option data-countryCode="MN" value="976">Mongolia (+976)</option>
+        <option data-countryCode="MS" value="1664">Montserrat (+1664)</option>
+        <option data-countryCode="MA" value="212">Morocco (+212)</option>
+        <option data-countryCode="MZ" value="258">Mozambique (+258)</option>
+        <option data-countryCode="MN" value="95">Myanmar (+95)</option>
+        <option data-countryCode="NA" value="264">Namibia (+264)</option>
+        <option data-countryCode="NR" value="674">Nauru (+674)</option>
+        <option data-countryCode="NP" value="977">Nepal (+977)</option>
+        <option data-countryCode="NL" value="31">Netherlands (+31)</option>
+        <option data-countryCode="NC" value="687">New Caledonia (+687)</option>
+        <option data-countryCode="NZ" value="64">New Zealand (+64)</option>
+        <option data-countryCode="NI" value="505">Nicaragua (+505)</option>
+        <option data-countryCode="NE" value="227">Niger (+227)</option>
+        <option data-countryCode="NG" value="234">Nigeria (+234)</option>
+        <option data-countryCode="NU" value="683">Niue (+683)</option>
+        <option data-countryCode="NF" value="672">Norfolk Islands (+672)</option>
+        <option data-countryCode="NP" value="670">Northern Marianas (+670)</option>
+        <option data-countryCode="NO" value="47">Norway (+47)</option>
+        <option data-countryCode="OM" value="968">Oman (+968)</option>
+        <option data-countryCode="PW" value="680">Palau (+680)</option>
+        <option data-countryCode="PA" value="507">Panama (+507)</option>
+        <option data-countryCode="PG" value="675">Papua New Guinea (+675)</option>
+        <option data-countryCode="PY" value="595">Paraguay (+595)</option>
+        <option data-countryCode="PE" value="51">Peru (+51)</option>
+        <option data-countryCode="PH" value="63">Philippines (+63)</option>
+        <option data-countryCode="PL" value="48">Poland (+48)</option>
+        <option data-countryCode="PT" value="351">Portugal (+351)</option>
+        <option data-countryCode="PR" value="1787">Puerto Rico (+1787)</option>
+        <option data-countryCode="QA" value="974">Qatar (+974)</option>
+        <option data-countryCode="RE" value="262">Reunion (+262)</option>
+        <option data-countryCode="RO" value="40">Romania (+40)</option>
+        <option data-countryCode="RU" value="7">Russia (+7)</option>
+        <option data-countryCode="RW" value="250">Rwanda (+250)</option>
+        <option data-countryCode="SM" value="378">San Marino (+378)</option>
+        <option data-countryCode="ST" value="239">Sao Tome &amp; Principe (+239)</option>
+        <option data-countryCode="SA" value="966">Saudi Arabia (+966)</option>
+        <option data-countryCode="SN" value="221">Senegal (+221)</option>
+        <option data-countryCode="CS" value="381">Serbia (+381)</option>
+        <option data-countryCode="SC" value="248">Seychelles (+248)</option>
+        <option data-countryCode="SL" value="232">Sierra Leone (+232)</option>
+        <option data-countryCode="SG" value="65">Singapore (+65)</option>
+        <option data-countryCode="SK" value="421">Slovak Republic (+421)</option>
+        <option data-countryCode="SI" value="386">Slovenia (+386)</option>
+        <option data-countryCode="SB" value="677">Solomon Islands (+677)</option>
+        <option data-countryCode="SO" value="252">Somalia (+252)</option>
+        <option data-countryCode="ZA" value="27">South Africa (+27)</option>
+        <option data-countryCode="ES" value="34">Spain (+34)</option>
+        <option data-countryCode="LK" value="94">Sri Lanka (+94)</option>
+        <option data-countryCode="SH" value="290">St. Helena (+290)</option>
+        <option data-countryCode="KN" value="1869">St. Kitts (+1869)</option>
+        <option data-countryCode="SC" value="1758">St. Lucia (+1758)</option>
+        <option data-countryCode="SD" value="249">Sudan (+249)</option>
+        <option data-countryCode="SR" value="597">Suriname (+597)</option>
+        <option data-countryCode="SZ" value="268">Swaziland (+268)</option>
+        <option data-countryCode="SE" value="46">Sweden (+46)</option>
+        <option data-countryCode="CH" value="41">Switzerland (+41)</option>
+        <option data-countryCode="SI" value="963">Syria (+963)</option>
+        <option data-countryCode="TW" value="886">Taiwan (+886)</option>
+        <option data-countryCode="TJ" value="7">Tajikstan (+7)</option>
+        <option data-countryCode="TH" value="66">Thailand (+66)</option>
+        <option data-countryCode="TG" value="228">Togo (+228)</option>
+        <option data-countryCode="TO" value="676">Tonga (+676)</option>
+        <option data-countryCode="TT" value="1868">Trinidad &amp; Tobago (+1868)</option>
+        <option data-countryCode="TN" value="216">Tunisia (+216)</option>
+        <option data-countryCode="TR" value="90">Turkey (+90)</option>
+        <option data-countryCode="TM" value="7">Turkmenistan (+7)</option>
+        <option data-countryCode="TM" value="993">Turkmenistan (+993)</option>
+        <option data-countryCode="TC" value="1649">Turks &amp; Caicos Islands (+1649)</option>
+        <option data-countryCode="TV" value="688">Tuvalu (+688)</option>
+        <option data-countryCode="UG" value="256">Uganda (+256)</option>
+        <option data-countryCode="GB" value="44">UK (+44)</option>
+        <option data-countryCode="UA" value="380">Ukraine (+380)</option>
+        <option data-countryCode="AE" value="971">United Arab Emirates (+971)</option>
+        <option data-countryCode="UY" value="598">Uruguay (+598)</option>
+        <option data-countryCode="US" value="1">USA (+1)</option>
+        <option data-countryCode="UZ" value="7">Uzbekistan (+7)</option>
+        <option data-countryCode="VU" value="678">Vanuatu (+678)</option>
+        <option data-countryCode="VA" value="379">Vatican City (+379)</option>
+        <option data-countryCode="VE" value="58">Venezuela (+58)</option>
+        <option data-countryCode="VN" value="84">Vietnam (+84)</option>
+        <option data-countryCode="VG" value="84">Virgin Islands - British (+1284)</option>
+        <option data-countryCode="VI" value="84">Virgin Islands - US (+1340)</option>
+        <option data-countryCode="WF" value="681">Wallis &amp; Futuna (+681)</option>
+        <option data-countryCode="YE" value="969">Yemen (North)(+969)</option>
+        <option data-countryCode="YE" value="967">Yemen (South)(+967)</option>
+        <option data-countryCode="ZM" value="260">Zambia (+260)</option>
+        <option data-countryCode="ZW" value="263">Zimbabwe (+263)</option>
+      </select>
+      <input
+        type="tel"
+        class="notify-me__phone"
+        autocomplete="tel-national"
+        aria-label="Phone number"
+        placeholder="Enter phone..."
+      >
+    </div>
+    <button type="button" class="notify-me__submit btn">Remind me</button>
+  </notify-me>
+
+  <script src="https://vinodcookware.com/cdn/shop/t/27/assets/notify-me.js?v=35848003248612850161796276921" defer="defer"></script><link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-pickup-availability.css?v=34645222959864780961785320753" rel="stylesheet" type="text/css" media="all" />
+<pickup-availability
+      class="product__pickup-availabilities quick-add-hidden"
+      
+      data-root-url="/"
+      data-variant-id="68203191959705"
+      data-has-only-default-variant="false"
+      data-product-page-color-scheme="gradient color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94"
+    >
+      <template>
+        <pickup-availability-preview class="pickup-availability-preview">
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-unavailable" viewBox="0 0 20 20"><path fill="#DE3618" stroke="#fff" d="M13.94 3.94 10 7.878l-3.94-3.94A1.499 1.499 0 1 0 3.94 6.06L7.88 10l-3.94 3.94a1.499 1.499 0 1 0 2.12 2.12L10 12.12l3.94 3.94a1.497 1.497 0 0 0 2.12 0 1.5 1.5 0 0 0 0-2.12L12.122 10l3.94-3.94a1.499 1.499 0 1 0-2.121-2.12z"/></svg>
+</span>
+          <div class="pickup-availability-info">
+            <p class="caption-large">Couldn&#39;t load pickup availability</p>
+            <button class="pickup-availability-button link link--text underlined-link">
+              Refresh
+            </button>
+          </div>
+        </pickup-availability-preview>
+      </template>
+    </pickup-availability>
+
+    <script src="https://vinodcookware.com/cdn/shop/t/27/assets/pickup-availability.js?v=78418059211521962961785320756" defer="defer"></script></div>
+
+
+
+<div style="margin-top:16px;">
+<p style="font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin:0 0 12px 0;">Best For</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;">
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Dal</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Rajma</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Biryani</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Pulao</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Sabzi</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Khichdi</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Gravies</span>
+
+
+</div>
+</div>
+
+<div style="display:flex;align-items:center;gap:10px;padding:16px 0;border-top:1px solid #e5e5e5;">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 4v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+<span><strong>Free Shipping On all orders over ₹500</strong> </span>
+</div>
+
+<script src="https://vinodcookware.com/cdn/shop/t/27/assets/share.js?v=13024540447964430191785320754" defer="defer"></script>
+
+<share-button id="Share-template--28495274442905__main" class="share-button quick-add-hidden" >
+  <button class="share-button__button hidden">
+    <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"/><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"/></svg>
+</span>
+    Share
+  </button>
+  <details id="Details-share-template--28495274442905__main">
+    <summary class="share-button__button">
+      <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"/><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"/></svg>
+</span>
+      Share
+    </summary>
+    <div class="share-button__fallback motion-reduce">
+      <div class="field">
+        <span id="ShareMessage-template--28495274442905__main" class="share-button__message hidden" role="status"> </span>
+        <input
+          type="text"
+          class="field__input"
+          id="ShareUrl-template--28495274442905__main"
+          value="/products/test-pressurecooker?variant=68203191959705"
+          placeholder="Link"
+          onclick="this.select();"
+          readonly
+        >
+        <label class="field__label" for="ShareUrl-template--28495274442905__main">Link</label>
+      </div>
+      <button class="share-button__close hidden">
+        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"/></svg>
+</span>
+        <span class="visually-hidden">Close share</span>
+      </button>
+      <button class="share-button__copy">
+        <span class="svg-wrapper"><svg
+  class="icon icon-clipboard"
+  width="11"
+  height="13"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  viewBox="0 0 11 13"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M2 1a1 1 0 011-1h7a1 1 0 011 1v9a1 1 0 01-1 1V1H2zM1 2a1 1 0 00-1 1v9a1 1 0 001 1h7a1 1 0 001-1V3a1 1 0 00-1-1H1zm0 10V3h7v9H1z" fill="currentColor"/>
+</svg>
+</span>
+        <span class="visually-hidden">Copy link</span>
+      </button>
+    </div>
+  </details>
+</share-button>
+
+<a href="/products/test-pressurecooker" class="link product__view-details animate-arrow">
+            View full details
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg>
+</a>
+        </section>
+      </div>
+    </div>
+
+    
+
+<product-modal id="ProductModal-template--28495274442905__main" class="product-media-modal media-modal">
+  <div
+    class="product-media-modal__dialog color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94 gradient"
+    role="dialog"
+    aria-label="Media gallery"
+    aria-modal="true"
+    tabindex="-1"
+  >
+    <button
+      id="ModalClose-template--28495274442905__main"
+      type="button"
+      class="product-media-modal__toggle"
+      aria-label="Close"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"/></svg>
+
+    </button>
+
+    <div
+      class="product-media-modal__content color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94 gradient"
+      role="document"
+      aria-label="Media gallery"
+      tabindex="0"
+    >
+<img
+    class="global-media-settings global-media-settings--no-shadow product__media-item--variant"
+    srcset="https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=550 550w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=1100 1100w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=1445 1445w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=1680 1680w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=2048 2048w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=2200 2200w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=2890 2890w,//vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967 3000w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/PSP01880.jpg?v=1754126967&width=1445"
+    alt="Vinod Platinum Plus Outer Lid Pressure Cooker"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="31680997785753"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&width=550 550w,//vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705 569w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/61YcZ_WYXRL._SX569.jpg?v=1778227705&width=1445"
+    alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Full Product View with Size Variants | Vinod Cookware India"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="36344810569881"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&width=550 550w,//vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705 569w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/71S4YqrIOFL._SX569.jpg?v=1778227705&width=1445"
+    alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Triply Stainless Steel Body and Lid Detail | Vinod Cookware India"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="36344810668185"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&width=550 550w,//vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705 569w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/61kjfy40puL._SX569.jpg?v=1778227705&width=1445"
+    alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Safety Valve and Whistle Close Up | Vinod Cookware India"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="36344810700953"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&width=550 550w,//vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704 569w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/71nbUfBzKVL._SX569.jpg?v=1778227704&width=1445"
+    alt="Vinod Platinum Plus Outer Lid Pressure Cooker - Induction Friendly SAS Base Detail | Vinod Cookware India"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="36344810635417"
+  ></div>
+  </div>
+</product-modal>
+
+
+    
+<script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-modal.js?v=116616134454508949461785320754" defer="defer"></script>
+      <script src="https://vinodcookware.com/cdn/shop/t/27/assets/media-gallery.js?v=183153276817008820251786532056" defer="defer"></script><script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-gallery-autoplay.js?v=113681035861588400431788191064" defer="defer"></script><script type="application/ld+json">
+      {"@context":"http:\/\/schema.org\/","@id":"\/products\/test-pressurecooker#product","@type":"ProductGroup","brand":{"@type":"Brand","name":"Vinod Cookware India Pvt. Ltd."},"category":"Pressure Cookers \u0026 Canners","description":"\nIntroducing the Platinum Triply Stainless Steel Handi Shape Pressure Cooker, your perfect kitchen companion for creating delicious meals with ease and precision. Crafted from premium triply stainless steel, this pressure cooker ensures uniform heat distribution for consistently cooked dishes, whether you're preparing hearty stews, tender meats, or fluffy rice and beans.Designed with both functionality and safety in mind, the outer lid design of the Platinum Triply Stainless Steel Handi Shape Pressure Cooker securely locks in place, allowing for rapid pressure buildup and faster cooking times. Its innovative extra haul for steam release provides added safety and control over steam release, ensuring a hassle-free cooking experience.Versatile and adaptable, this pressure cooker is fully induction friendly, catering to all types of stovetops including gas, electric, ceramic, and induction. From quick weekday dinners to elaborate weekend meals, the Platinum Triply Stainless Steel Handi Shape Pressure Cooker offers unparalleled performance and efficiency.Whether you're a novice in the kitchen or a seasoned chef, the Platinum Triply Stainless Steel Handi Shape Pressure Cooker promises to elevate your cooking experience. Invest in quality, convenience, and style with a cooker that blends modern innovation with timeless design. Make every meal a masterpiece with the Platinum Triply Stainless Steel Handi Shape Pressure Cooker.\n\nAdditional Information\n\n\n\n\nBase\nGas Compatible and Induction Compatible\n\n\nMaterial\n Platinum\n\n\nDishwasher Safe\nYes\n\n\nPackage Content (1.U.)\n1 N. Cooker\n\n\nWarranty Details\n24 Months Warranty\n\n\nDimension (cm.)\n(L x W x H) -\n\n\nWeight (kg.)\n\n\n\nManufactured By\nVinod Cookware, S No. 13\/2 , 14 \u0026amp; 51\/1, Village : Shelvali Taluka - Palghar Thane, Maharashtra 401404. \n\n\n\nCountry of Origin \nIndia\n\n\n","hasVariant":[{"@id":"\/products\/test-pressurecooker?variant=68203191861401#variant","@type":"Product","gtin":"8904407608123","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/PSP01880.jpg?v=1754126967\u0026width=1920","name":"test-pressurecooker - 1.5 L","offers":{"@id":"\/products\/test-pressurecooker?variant=68203191861401#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"2762.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/test-pressurecooker?variant=68203191861401"},"sku":"test1"},{"@id":"\/products\/test-pressurecooker?variant=68203191894169#variant","@type":"Product","gtin":"8904407608130","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/PSP01880.jpg?v=1754126967\u0026width=1920","name":"test-pressurecooker - 3 L","offers":{"@id":"\/products\/test-pressurecooker?variant=68203191894169#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"3668.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/test-pressurecooker?variant=68203191894169"},"sku":"test2"},{"@id":"\/products\/test-pressurecooker?variant=68203191926937#variant","@type":"Product","gtin":"8904407608147","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/PSP01880.jpg?v=1754126967\u0026width=1920","name":"test-pressurecooker - 5 L","offers":{"@id":"\/products\/test-pressurecooker?variant=68203191926937#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"4310.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/test-pressurecooker?variant=68203191926937"},"sku":"test3"},{"@id":"\/products\/test-pressurecooker?variant=68203191959705#variant","@type":"Product","gtin":"8904407608154","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/PSP01880.jpg?v=1754126967\u0026width=1920","name":"test-pressurecooker - 7 L","offers":{"@id":"\/products\/test-pressurecooker?variant=68203191959705#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"4879.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/test-pressurecooker?variant=68203191959705"},"sku":"test4"}],"name":"test-pressurecooker","productGroupID":"15551428690073","url":"https:\/\/vinodcookware.com\/products\/test-pressurecooker"}
+    </script>
+  </div>
+</product-info>
+
+
+</section>

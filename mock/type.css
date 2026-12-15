@@ -1,0 +1,17 @@
+/* Vinod — one price & product-card type system across cards, PDP, sticky bar, modals, cart (mockup).
+   ink   #1a1a1a : product names, current/sale price, totals
+   muted #6b5f58 : "From", labels
+   strike #8b8580: MRP (struck through)
+   save  #1d8a3a : "% OFF", "You save" */
+:root{--k-ink:#1a1a1a;--k-muted:#6b5f58;--k-strike:#8b8580;--k-save:#1d8a3a}
+html .card__heading a,html .kh-pc-t,html .kpl-t,html .krv-t,html .kbd-t,html .kc-li-t,html .kc-li-t a,html .kc-up-t,html .kc-up-t a,html .ksw-t{color:var(--k-ink)!important;text-transform:none!important;letter-spacing:0!important}
+html .kh-pc-t:hover,html .kpl-t:hover,html .krv-t:hover,html .kbd-t:hover,html .card__heading a:hover{color:#b71c1c!important}
+html .price-item--sale,html .price:not(.price--on-sale) .price__regular .price-item--regular,
+html .kh-px b,html .kpl-px b,html .krv-px b,html .kbd-px b,html .kbd-tot b,html .ksg-px b,html .kvm__sale,
+html .kc-li-px b,html .kc-up-px b,html .kc-ck-tot b,html .kh-rv-p a em,html .kpl-col em strong,html .kh-range small{color:var(--k-ink)!important}
+html .card-wrapper .price-item--sale,html .card-wrapper .price:not(.price--on-sale) .price-item--regular,html .kvm__sale{font-weight:700!important}
+html s.price-item--regular,html .kh-px s,html .kpl-px s,html .krv-px s,html .kbd-px s,html .ksg-px s,html .kvm__mrp,html .kc-up-px s,html .kc-li-px s,html .kh-rv-p a s{color:var(--k-strike)!important;font-weight:400!important}
+html .kh-px small,html .kpl-from{color:var(--k-muted)!important}
+html .kc-cp-save,html .kc-sum-save,html .kh-save{color:var(--k-save)!important}
+html .kvm__tag--off,html .kpc-off,html .kh-pc-off,html .kpl-off,html .krv-off{background:var(--k-save)!important;color:#fff!important;border:0!important;border-radius:999px!important;font-weight:700!important}
+html .kc-up-off{color:var(--k-save)!important;font-weight:700!important}

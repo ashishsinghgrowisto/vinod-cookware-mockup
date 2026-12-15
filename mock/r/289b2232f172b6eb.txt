@@ -1,0 +1,210 @@
+<div id="shopify-section-predictive-search" class="shopify-section">
+
+  <div id="predictive-search-results" role="listbox"><div
+        id="predictive-search-results-groups-wrapper"
+        class="predictive-search__results-groups-wrapper"
+      ><div class="predictive-search__result-group"><div>
+        <h2 id="predictive-search-queries" class="predictive-search__heading text-body caption-with-letter-spacing">Suggestions</h2>
+        <ul
+          id="predictive-search-results-queries-list"
+          class="predictive-search__results-list list-unstyled"
+          role="group"
+          aria-labelledby="predictive-search-queries"
+        ><li
+              id="predictive-search-option-query-1"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=dosa+tawa&_pos=1&_psq=tawa&_psid=cd2be095c&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="dosa tawa"
+                  >
+                    <span>dosa </span><mark>tawa</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-2"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=tawa&_pos=2&_psq=tawa&_psid=cd2be095c&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="tawa"
+                  >
+                    <mark>tawa</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-3"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=roti+tawa&_pos=3&_psq=tawa&_psid=cd2be095c&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="roti tawa"
+                  >
+                    <span>roti </span><mark>tawa</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-4"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=cast+iron+tawa&_pos=4&_psq=tawa&_psid=cd2be095c&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="cast iron tawa"
+                  >
+                    <span>cast iron </span><mark>tawa</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-5"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=triply+stainless+steel+dosa+tawa&_pos=5&_psq=tawa&_psid=cd2be095c&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="triply stainless steel dosa tawa"
+                  >
+                    <span>triply stainless steel dosa </span><mark>tawa</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-collection-1"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/collections/tawa-2?_pos=1&_psq=tawa&_psid=cd2be095c&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p class="predictive-search__item-heading h5">Tawa</p>
+                </div>
+              </a>
+            </li></ul>
+      </div></div><div class="predictive-search__result-group"><div>
+            <h2
+              id="predictive-search-products"
+              class="predictive-search__heading text-body caption-with-letter-spacing"
+            >Products</h2>
+            <ul
+              id="predictive-search-results-products-list"
+              class="predictive-search__results-list list-unstyled"
+              role="group"
+              aria-labelledby="predictive-search-products"
+            ><li
+                  id="predictive-search-option-product-1"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-hard-anodised-tawa?_pos=1&_psq=tawa&_psid=cd2be095c&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/products/VINOD_DAY_25244_1_d77bef5f-1f36-4452-a408-b2b65664e6f5.jpg?v=1754127223&width=150"
+                        alt="Vinod Hard Anodised Tawa - Lifestyle Cooking Shot | Vinod Cookware India"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Hard Anodised Tawa</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-2"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-platinum-sas-pro-flat-multi-tawa?_pos=2&_psq=tawa&_psid=cd2be095c&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/ChatGPTImageJun23_2026_03_36_12PM.png?v=1782212014&width=150"
+                        alt="Vinod Platinum SAS Pro Flat Multi Purpose Tawa"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Platinum SAS Pro Flat Multi Tawa (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-3"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-hard-anodised-tawa-induction?_pos=3&_psq=tawa&_psid=cd2be095c&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/VinodHardAnodisedTawa_InductionFriendly.jpg?v=1754127214&width=150"
+                        alt="Vinod Hard Anodised Tawa Induction Friendly - Main View | Vinod Cookware India"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Hard Anodised Tawa (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-4"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-zest-flat-multi-tawa?_pos=4&_psq=tawa&_psid=cd2be095c&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/VINOD_DAY_15053.jpg?v=1754127239&width=150"
+                        alt="Vinod Zest Non Stick Flat Multi Tawa"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Zest Non-Stick Flat Multi Tawa</p></div>
+                  </a>
+                </li></ul>
+          </div></div></div>
+
+<div class="predictive-search__loading-state">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div id="predictive-search-option-search-keywords" class="predictive-search__search-for-button">
+      <button
+        class="predictive-search__item predictive-search__item--term link link--text h5 animate-arrow"
+        tabindex="-1"
+        role="option"
+        aria-selected="false"
+      >
+        <span data-predictive-search-search-for-text>Search for “tawa”</span>
+        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+
+  <span class="hidden" data-predictive-search-live-region-count-value>
+    10 results: 6 suggestions, 4 products
+  </span></div>

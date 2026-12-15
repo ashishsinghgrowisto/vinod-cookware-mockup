@@ -1,0 +1,210 @@
+<div id="shopify-section-predictive-search" class="shopify-section">
+
+  <div id="predictive-search-results" role="listbox"><div
+        id="predictive-search-results-groups-wrapper"
+        class="predictive-search__results-groups-wrapper"
+      ><div class="predictive-search__result-group"><div>
+        <h2 id="predictive-search-queries" class="predictive-search__heading text-body caption-with-letter-spacing">Suggestions</h2>
+        <ul
+          id="predictive-search-results-queries-list"
+          class="predictive-search__results-list list-unstyled"
+          role="group"
+          aria-labelledby="predictive-search-queries"
+        ><li
+              id="predictive-search-option-query-1"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=triply&_pos=1&_psq=triply&_psid=37db2e1f8&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="triply"
+                  >
+                    <mark>triply</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-2"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=triply+kadai&_pos=2&_psq=triply&_psid=37db2e1f8&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="triply kadai"
+                  >
+                    <mark>triply</mark><span> kadai</span>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-3"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=triply+pressure+cooker&_pos=3&_psq=triply&_psid=37db2e1f8&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="triply pressure cooker"
+                  >
+                    <mark>triply</mark><span> pressure cooker</span>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-4"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=vinod+platinum+triply+pressure+cooker&_pos=4&_psq=triply&_psid=37db2e1f8&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="vinod platinum triply pressure cooker"
+                  >
+                    <span>vinod platinum </span><mark>triply</mark><span> pressure cooker</span>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-5"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=triply+stainless+steel+dosa+tawa&_pos=5&_psq=triply&_psid=37db2e1f8&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="triply stainless steel dosa tawa"
+                  >
+                    <mark>triply</mark><span> stainless steel dosa tawa</span>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-collection-1"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/collections/triply-platinum-sas-pro-website?_pos=1&_psq=triply&_psid=37db2e1f8&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p class="predictive-search__item-heading h5">Triply &amp; SAS Pro Cookware</p>
+                </div>
+              </a>
+            </li></ul>
+      </div></div><div class="predictive-search__result-group"><div>
+            <h2
+              id="predictive-search-products"
+              class="predictive-search__heading text-body caption-with-letter-spacing"
+            >Products</h2>
+            <ul
+              id="predictive-search-results-products-list"
+              class="predictive-search__results-list list-unstyled"
+              role="group"
+              aria-labelledby="predictive-search-products"
+            ><li
+                  id="predictive-search-option-product-1"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-platinum-triply-outer-lid-pressure-cooker?_pos=1&_psq=triply&_psid=37db2e1f8&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/Festive_pressure_cooker_warmly_framed.png?v=1791975413&width=150"
+                        alt="Vinod Platinum Triply Stainless Steel Pressure Cooker"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Platinum Triply Stainless Steel Outer Lid Pressure Cooker (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-2"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-platinum-triply-extra-deep-kadai?_pos=2&_psq=triply&_psid=37db2e1f8&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/ChatGPTImageJun17_2026_06_20_04PM.png?v=1781700683&width=150"
+                        alt="Vinod Platinum Triply Stainless Steel Extra Deep Kadai with Lid"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Platinum Triply Stainless Steel Extra Deep Kadai with Lid (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-3"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-platinum-triply-deep-pan-pressure-cooker?_pos=3&_psq=triply&_psid=37db2e1f8&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/Festive_Stainless_Steel_Pressure_Cooker_3.png?v=1791976164&width=150"
+                        alt="Vinod Platinum Triply Deep Pan Pressure Cooker (Induction Friendly)"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Platinum Triply Stainless Steel Deep Pan Pressure Cooker (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-4"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-grandior-pro-set-3-pc?_pos=4&_psq=triply&_psid=37db2e1f8&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/13cm_37__jpg.jpg?v=1786452928&width=150"
+                        alt="Vinod Grandior Triply (SAS Metal) Pro Set - 3 pcs"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Grandior Pro Triply Gift Set - 3 pc (Induction Friendly)</p></div>
+                  </a>
+                </li></ul>
+          </div></div></div>
+
+<div class="predictive-search__loading-state">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div id="predictive-search-option-search-keywords" class="predictive-search__search-for-button">
+      <button
+        class="predictive-search__item predictive-search__item--term link link--text h5 animate-arrow"
+        tabindex="-1"
+        role="option"
+        aria-selected="false"
+      >
+        <span data-predictive-search-search-for-text>Search for “triply”</span>
+        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+
+  <span class="hidden" data-predictive-search-live-region-count-value>
+    10 results: 6 suggestions, 4 products
+  </span></div>

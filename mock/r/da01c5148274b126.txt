@@ -1,0 +1,941 @@
+<section id="shopify-section-template--20367686369433__main" class="shopify-section section"><product-info
+  id="MainProduct-template--20367686369433__main"
+  class="section-template--20367686369433__main-padding gradient color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94"
+  data-section="template--20367686369433__main"
+  data-product-id="7309123747993"
+  data-update-url="true"
+  data-url="/products/vinod-zest-frypan"
+  
+>
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/section-main-product.css?v=64882252043147398021787225345" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-accordion.css?v=7971072480289620591785320755" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-price.css?v=47596247576480123001785320753" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-slider.css?v=14039311878856620671785320756" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-rating.css?v=179577762467860590411785320755" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-deferred-media.css?v=14096082462203297471785320755" rel="stylesheet" type="text/css" media="all" />
+
+  
+    <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-product-variant-picker.css?v=101198305663325844211785320754" rel="stylesheet" type="text/css" media="all" />
+    <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-swatch-input.css?v=61683592951238328641785320753" rel="stylesheet" type="text/css" media="all" />
+    <link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-swatch.css?v=6811383713633888781785320753" rel="stylesheet" type="text/css" media="all" />
+  
+<style data-shopify>.section-template--20367686369433__main-padding {
+      padding-top: 27px;
+      padding-bottom: 27px;
+    }
+
+    @media screen and (min-width: 750px) {
+      .section-template--20367686369433__main-padding {
+        padding-top: 36px;
+        padding-bottom: 36px;
+      }
+    }</style><script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-info.js?v=16203316012296685121785320754" defer="defer"></script>
+  <script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-form.js?v=16477139885528072191785320754" defer="defer"></script>
+
+  <div class="page-width">
+    <div class="product product--medium product--left product--thumbnail_slider product--mobile-show grid grid--1-col grid--2-col-tablet">
+      <div class="grid__item product__media-wrapper">
+        
+<media-gallery
+  id="MediaGallery-template--20367686369433__main"
+  role="region"
+  
+    class="product__column-sticky"
+  
+  aria-label="Gallery Viewer"
+  data-desktop-layout="thumbnail_slider"
+  data-autoplay="true"
+  data-speed="3"
+>
+  <div id="GalleryStatus-template--20367686369433__main" class="visually-hidden" role="status"></div>
+  <slider-component id="GalleryViewer-template--20367686369433__main" class="slider-mobile-gutter">
+    <a class="skip-to-content-link button visually-hidden quick-add-hidden" href="#ProductInfo-template--20367686369433__main">
+      Skip to product information
+    </a>
+    <ul
+      id="Slider-Gallery-template--20367686369433__main"
+      class="product__media-list contains-media grid grid--peek list-unstyled slider slider--mobile"
+      role="list"
+    ><li
+          id="Slide-template--20367686369433__main-30199460823193"
+          class="product__media-item grid__item slider__slide is-active scroll-trigger animate--fade-in"
+          data-media-id="template--20367686369433__main-30199460823193"
+        >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--20367686369433__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1946" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=1946 1946w" width="1946" height="1946" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="30199460823193"
+    >
+      <span class="visually-hidden">
+        Open media 1 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+        </li>
+          
+<li
+            id="Slide-template--20367686369433__main-30199460954265"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--20367686369433__main-30199460954265"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--20367686369433__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1946" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="30199460954265"
+    >
+      <span class="visually-hidden">
+        Open media 2 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li>
+<li
+            id="Slide-template--20367686369433__main-30199460921497"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--20367686369433__main-30199460921497"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--20367686369433__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1946" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="30199460921497"
+    >
+      <span class="visually-hidden">
+        Open media 3 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li>
+<li
+            id="Slide-template--20367686369433__main-30199460855961"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--20367686369433__main-30199460855961"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--20367686369433__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1946" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="30199460855961"
+    >
+      <span class="visually-hidden">
+        Open media 4 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li>
+<li
+            id="Slide-template--20367686369433__main-30199460888729"
+            class="product__media-item grid__item slider__slide scroll-trigger animate--fade-in"
+            data-media-id="template--20367686369433__main-30199460888729"
+          >
+
+<div
+  class="product-media-container media-type-image media-fit-contain global-media-settings gradient constrain-height"
+  style="--ratio: 1.0; --preview-ratio: 1.0;"
+>
+  
+  <modal-opener
+    class="product__modal-opener product__modal-opener--image"
+    data-modal="#ProductModal-template--20367686369433__main"
+  >
+    <span
+      class="product__media-icon motion-reduce quick-add-hidden product__media-icon--lightbox"
+      aria-hidden="true"
+    >
+      
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 19 19"><path fill="currentColor" fill-rule="evenodd" d="M4.667 7.94a.5.5 0 0 1 .499-.501l5.534-.014a.5.5 0 1 1 .002 1l-5.534.014a.5.5 0 0 1-.5-.5" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M7.926 4.665a.5.5 0 0 1 .501.498l.014 5.534a.5.5 0 1 1-1 .003l-.014-5.534a.5.5 0 0 1 .499-.501" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M12.832 3.03a6.931 6.931 0 1 0-9.802 9.802 6.931 6.931 0 0 0 9.802-9.802M2.323 2.323a7.931 7.931 0 0 1 11.296 11.136l4.628 4.628a.5.5 0 0 1-.707.707l-4.662-4.662A7.932 7.932 0 0 1 2.323 2.323" clip-rule="evenodd"/></svg>
+</span>
+      
+    </span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div class="product__media media media--transparent">
+      <img src="https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1946" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=246 246w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=493 493w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=600 600w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=713 713w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=823 823w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=990 990w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1100 1100w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1206 1206w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1346 1346w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1426 1426w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1646 1646w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=1946 1946w" width="1946" height="1946" loading="lazy" class="image-magnify-lightbox" sizes="(min-width: 1200px) 605px, (min-width: 990px) calc(55.0vw - 10rem), (min-width: 750px) calc((100vw - 11.5rem) / 2), calc(100vw / 1 - 4rem)">
+    </div>
+    <button
+      class="product__media-toggle quick-add-hidden product__media-zoom-lightbox"
+      type="button"
+      aria-haspopup="dialog"
+      data-media-id="30199460888729"
+    >
+      <span class="visually-hidden">
+        Open media 5 in modal
+      </span>
+    </button>
+  </modal-opener></div>
+
+          </li></ul>
+    <div class="slider-buttons quick-add-hidden small-hide">
+      <button
+        type="button"
+        class="slider-button slider-button--prev"
+        name="previous"
+        aria-label="Slide left"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+      <div class="slider-counter caption">
+        <span class="slider-counter--current">1</span>
+        <span aria-hidden="true"> / </span>
+        <span class="visually-hidden">of</span>
+        <span class="slider-counter--total">5</span>
+      </div>
+      <button
+        type="button"
+        class="slider-button slider-button--next"
+        name="next"
+        aria-label="Slide right"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </div>
+  </slider-component><slider-component
+      id="GalleryThumbnails-template--20367686369433__main"
+      class="thumbnail-slider slider-mobile-gutter quick-add-hidden"
+    >
+      <button
+        type="button"
+        class="slider-button slider-button--prev"
+        name="previous"
+        aria-label="Slide left"
+        aria-controls="GalleryThumbnails-template--20367686369433__main"
+        data-step="3"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+      <ul
+        id="Slider-Thumbnails-template--20367686369433__main"
+        class="thumbnail-list list-unstyled slider slider--mobile slider--tablet-up"
+      ><li
+            id="Slide-Thumbnails-template--20367686369433__main-0"
+            class="thumbnail-list__item slider__slide thumbnail-list_item--variant"
+            data-target="template--20367686369433__main-30199460823193"
+            data-media-position="1"
+          ><button
+              class="thumbnail global-media-settings global-media-settings--no-shadow"
+              aria-label="Load image 1 in gallery view"
+              aria-current="true"
+              aria-controls="GalleryViewer-template--20367686369433__main"
+              aria-describedby="Thumbnail-template--20367686369433__main-0"
+            >
+              <img src="https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=416" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--20367686369433__main-0">
+            </button>
+          </li><li
+              id="Slide-Thumbnails-template--20367686369433__main-2"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--20367686369433__main-30199460954265"
+              data-media-position="2"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 2 in gallery view"
+                
+                aria-controls="GalleryViewer-template--20367686369433__main"
+                aria-describedby="Thumbnail-template--20367686369433__main-2
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=416" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--20367686369433__main-2
+">
+              </button>
+            </li><li
+              id="Slide-Thumbnails-template--20367686369433__main-3"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--20367686369433__main-30199460921497"
+              data-media-position="3"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 3 in gallery view"
+                
+                aria-controls="GalleryViewer-template--20367686369433__main"
+                aria-describedby="Thumbnail-template--20367686369433__main-3
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=416" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--20367686369433__main-3
+">
+              </button>
+            </li><li
+              id="Slide-Thumbnails-template--20367686369433__main-4"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--20367686369433__main-30199460855961"
+              data-media-position="4"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 4 in gallery view"
+                
+                aria-controls="GalleryViewer-template--20367686369433__main"
+                aria-describedby="Thumbnail-template--20367686369433__main-4
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=416" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--20367686369433__main-4
+">
+              </button>
+            </li><li
+              id="Slide-Thumbnails-template--20367686369433__main-5"
+              class="thumbnail-list__item slider__slide"
+              data-target="template--20367686369433__main-30199460888729"
+              data-media-position="5"
+            ><button
+                class="thumbnail global-media-settings global-media-settings--no-shadow"
+                aria-label="Load image 5 in gallery view"
+                
+                aria-controls="GalleryViewer-template--20367686369433__main"
+                aria-describedby="Thumbnail-template--20367686369433__main-5
+"
+              >
+                <img src="https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=416" alt="Vinod Zest Non Stick Fry Pan" srcset="https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=54 54w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=74 74w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=104 104w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=162 162w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=208 208w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=324 324w, https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&amp;width=416 416w" width="416" height="416" loading="lazy" sizes="(min-width: 1200px) calc((605 - 4rem) / 4),
+          (min-width: 990px) calc((55.0vw - 4rem) / 4),
+          (min-width: 750px) calc((100vw - 15rem) / 8),
+          calc((100vw - 8rem) / 3)" id="Thumbnail-template--20367686369433__main-5
+">
+              </button>
+            </li></ul>
+      <button
+        type="button"
+        class="slider-button slider-button--next"
+        name="next"
+        aria-label="Slide right"
+        aria-controls="GalleryThumbnails-template--20367686369433__main"
+        data-step="3"
+      >
+        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </slider-component></media-gallery>
+
+      </div>
+      <div class="product__info-wrapper grid__item scroll-trigger animate--slide-in">
+        <section
+          id="ProductInfo-template--20367686369433__main"
+          class="product__info-container product__column-sticky"
+        ><div class="product__title" >
+                  <h1>Vinod Zest Non-Stick Frypan</h1>
+                  <a href="/products/vinod-zest-frypan" class="product__title">
+                    <h2 class="h1">
+                      Vinod Zest Non-Stick Frypan
+                    </h2>
+                  </a>
+                </div><div id="shopify-block-AQ2ZCemdPc090TzlBa__judge_me_reviews_preview_badge_RRGUWz" class="shopify-block shopify-app-block">
+
+  <div class='jdgm-widget jdgm-preview-badge'
+      data-id='7309123747993'
+      data-template='manual-installation'>
+    <div style='display:none' class='jdgm-prev-badge' data-average-rating='4.69' data-number-of-reviews='45' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='4.69' tabindex='0' aria-label='4.69 stars' role='button'> <span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--half'></span> </span> <span class='jdgm-prev-badge__text'> 4.7 / 5 · 45 reviews </span> </div>
+  </div>
+
+  
+
+
+
+</div>
+<p
+                  class="product__sku"
+                  id="Sku-template--20367686369433__main"
+                  role="status"
+                  
+                >
+                  <span>SKU:</span>ZFP20</p><div id="price-template--20367686369433__main" role="status" >
+<div
+    class="
+      price price--large price--on-sale price--show-badge"
+  >
+    <div class="price__container"><div class="price__regular"><span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span class="price-item price-item--regular">
+            <span class='money'>₹644.00</span>
+          </span></div>
+      <div class="price__sale">
+          <span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span>
+            <s class="price-item price-item--regular">
+              
+                <span class='money'>₹920.00</span>
+              
+            </s>
+          </span><span class="visually-hidden visually-hidden--inline">Sale price</span>
+        <span class="price-item price-item--sale price-item--last">
+          <span class='money'>₹644.00</span>
+        </span>
+      </div></div>
+      <span class="badge price__badge-sale color-scheme-4">
+        SAVE <span class='money'>₹276.00</span>
+      </span>
+
+      <span class="badge price__badge-sold-out color-scheme-3">
+        Sold out
+      </span></div>
+
+</div><div class="product__tax caption rte">Taxes included.
+<a href="/policies/shipping-policy">Shipping</a> calculated at checkout.
+</div><div ><form method="post" action="/cart/add" id="product-form-installment-template--20367686369433__main" accept-charset="UTF-8" class="installment caption-large" enctype="multipart/form-data"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="41870079656089">
+                    
+<input type="hidden" name="product-id" value="7309123747993" /><input type="hidden" name="section-id" value="template--20367686369433__main" /></form></div>
+<variant-selects
+    id="variant-selects-template--20367686369433__main"
+    data-section="template--20367686369433__main"
+    
+  ><fieldset class="js product-form__input product-form__input--pill">
+          <legend class="form__label">Diameter</legend>
+          
+
+<input
+      type="radio"
+      id="template--20367686369433__main-1-0"
+      name="Diameter-1
+"
+      value="18 cm"
+      form="product-form-template--20367686369433__main"
+      
+      
+      data-product-url=""
+    data-option-value-id="148846706841"
+    >
+    <label for="template--20367686369433__main-1-0">
+      18 cm<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--20367686369433__main-1-1"
+      name="Diameter-1
+"
+      value="20 cm"
+      form="product-form-template--20367686369433__main"
+      
+        checked
+      
+      
+      data-product-url=""
+    data-option-value-id="148846739609"
+    >
+    <label for="template--20367686369433__main-1-1">
+      20 cm<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--20367686369433__main-1-2"
+      name="Diameter-1
+"
+      value="22 cm"
+      form="product-form-template--20367686369433__main"
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="148846772377"
+    >
+    <label for="template--20367686369433__main-1-2">
+      22 cm<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--20367686369433__main-1-3"
+      name="Diameter-1
+"
+      value="24 cm"
+      form="product-form-template--20367686369433__main"
+      
+      
+      data-product-url=""
+    data-option-value-id="148846805145"
+    >
+    <label for="template--20367686369433__main-1-3">
+      24 cm<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--20367686369433__main-1-4"
+      name="Diameter-1
+"
+      value="26 cm"
+      form="product-form-template--20367686369433__main"
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="2062791049369"
+    >
+    <label for="template--20367686369433__main-1-4">
+      26 cm<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+<input
+      type="radio"
+      id="template--20367686369433__main-1-5"
+      name="Diameter-1
+"
+      value="28 cm"
+      form="product-form-template--20367686369433__main"
+      
+      
+        class="disabled"
+      
+      data-product-url=""
+    data-option-value-id="148846837913"
+    >
+    <label for="template--20367686369433__main-1-5">
+      28 cm<span class="visually-hidden label-unavailable">Variant sold out or unavailable</span>
+    </label>
+        </fieldset><script type="application/json" data-selected-variant>
+      {"id":41870079656089,"title":"20 cm","option1":"20 cm","option2":null,"option3":null,"sku":"ZFP20","requires_shipping":true,"taxable":true,"featured_image":{"id":37769349529753,"product_id":7309123747993,"position":1,"created_at":"2024-02-05T14:25:27+05:30","updated_at":"2025-08-02T15:04:04+05:30","alt":"Vinod Zest Non Stick Fry Pan","width":3000,"height":3000,"src":"\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244","variant_ids":[41870079623321,41870079656089,41870079688857,41870079721625,41870079754393,42156149473433]},"available":true,"name":"Vinod Zest Non-Stick Frypan - 20 cm","public_title":"20 cm","options":["20 cm"],"price":64400,"weight":0,"compare_at_price":92000,"inventory_management":"shopify","barcode":"827016060558","featured_media":{"alt":"Vinod Zest Non Stick Fry Pan","id":30199460823193,"position":1,"preview_image":{"aspect_ratio":1.0,"height":3000,"width":3000,"src":"\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}
+    </script>
+  </variant-selects>
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+<div
+                  id="Quantity-Form-template--20367686369433__main"
+                  class="product-form__input product-form__quantity"
+                  
+                >
+                  
+                  
+
+                  <span class="visually-hidden" id="quantity-label-template--20367686369433__main">Quantity</span>
+                  <label
+                    class="quantity__label form__label"
+                    for="Quantity-template--20367686369433__main"
+                    aria-labelledby="quantity-label-template--20367686369433__main"
+                  >
+                    <span aria-hidden="true">Quantity</span>
+                    <span class="quantity__rules-cart hidden" aria-hidden="true">
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<span
+                        >(<span class="quantity-cart">0</span> in cart)</span
+                      >
+                    </span>
+                  </label>
+                  <div class="price-per-item__container">
+                    <quantity-input class="quantity" data-url="/products/vinod-zest-frypan" data-section="template--20367686369433__main">
+                      <button class="quantity__button" name="minus" type="button">
+                        <span class="visually-hidden">Decrease quantity for Vinod Zest Non-Stick Frypan</span>
+                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-minus" viewBox="0 0 10 2"><path fill="currentColor" fill-rule="evenodd" d="M.5 1C.5.7.7.5 1 .5h8a.5.5 0 1 1 0 1H1A.5.5 0 0 1 .5 1" clip-rule="evenodd"/></svg>
+</span>
+                      </button>
+                      <input
+                        class="quantity__input"
+                        type="number"
+                        name="quantity"
+                        id="Quantity-template--20367686369433__main"
+                        data-cart-quantity="0"
+                        data-min="1"
+                        min="1"
+                        
+                        step="1"
+                        value="1"
+                        form="product-form-template--20367686369433__main"
+                      >
+                      <button class="quantity__button" name="plus" type="button">
+                        <span class="visually-hidden">Increase quantity for Vinod Zest Non-Stick Frypan</span>
+                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 10 10"><path fill="currentColor" fill-rule="evenodd" d="M1 4.51a.5.5 0 0 0 0 1h3.5l.01 3.5a.5.5 0 0 0 1-.01V5.5l3.5-.01a.5.5 0 0 0-.01-1H5.5L5.49.99a.5.5 0 0 0-1 .01v3.5l-3.5.01z" clip-rule="evenodd"/></svg>
+</span>
+                      </button>
+                    </quantity-input></div>
+                  <div class="quantity__rules caption" id="Quantity-Rules-template--20367686369433__main"></div></div>
+<div ><product-form
+      class="product-form"
+      data-hide-errors="false"
+      data-section-id="template--20367686369433__main"
+    >
+      <div class="product-form__error-message-wrapper" role="alert" hidden>
+        <span class="svg-wrapper"><svg class="icon icon-error" viewBox="0 0 13 13"><circle cx="6.5" cy="6.5" r="5.5" stroke="#fff" stroke-width="2"/><circle cx="6.5" cy="6.5" r="5.5" fill="#EB001B" stroke="#EB001B" stroke-width=".7"/><path fill="#fff" d="m5.874 3.528.1 4.044h1.053l.1-4.044zm.627 6.133c.38 0 .68-.288.68-.656s-.3-.656-.68-.656-.681.288-.681.656.3.656.68.656"/><path fill="#fff" stroke="#EB001B" stroke-width=".7" d="M5.874 3.178h-.359l.01.359.1 4.044.008.341h1.736l.008-.341.1-4.044.01-.359H5.873Zm.627 6.833c.56 0 1.03-.432 1.03-1.006s-.47-1.006-1.03-1.006-1.031.432-1.031 1.006.47 1.006 1.03 1.006Z"/></svg>
+</span>
+        <span class="product-form__error-message"></span>
+      </div><form method="post" action="/cart/add" id="product-form-template--20367686369433__main" accept-charset="UTF-8" class="form" enctype="multipart/form-data" novalidate="novalidate" data-type="add-to-cart-form"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input
+          type="hidden"
+          name="id"
+          value="41870079656089"
+          
+          class="product-variant-id"
+        ><div class="product-form__buttons"><button
+            id="ProductSubmitButton-template--20367686369433__main"
+            type="submit"
+            name="add"
+            class="product-form__submit button button--full-width button--secondary"
+            
+          >
+            <span>Add to cart
+</span>
+
+<div class="loading__spinner hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+</button><div data-shopify="payment-button" class="shopify-payment-button">  </div>
+</div><input type="hidden" name="product-id" value="7309123747993" /><input type="hidden" name="section-id" value="template--20367686369433__main" /></form></product-form><link href="https://vinodcookware.com/cdn/shop/t/27/assets/component-pickup-availability.css?v=34645222959864780961785320753" rel="stylesheet" type="text/css" media="all" />
+<pickup-availability
+      class="product__pickup-availabilities quick-add-hidden"
+      
+      data-root-url="/"
+      data-variant-id="41870079656089"
+      data-has-only-default-variant="false"
+      data-product-page-color-scheme="gradient color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94"
+    >
+      <template>
+        <pickup-availability-preview class="pickup-availability-preview">
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-unavailable" viewBox="0 0 20 20"><path fill="#DE3618" stroke="#fff" d="M13.94 3.94 10 7.878l-3.94-3.94A1.499 1.499 0 1 0 3.94 6.06L7.88 10l-3.94 3.94a1.499 1.499 0 1 0 2.12 2.12L10 12.12l3.94 3.94a1.497 1.497 0 0 0 2.12 0 1.5 1.5 0 0 0 0-2.12L12.122 10l3.94-3.94a1.499 1.499 0 1 0-2.121-2.12z"/></svg>
+</span>
+          <div class="pickup-availability-info">
+            <p class="caption-large">Couldn&#39;t load pickup availability</p>
+            <button class="pickup-availability-button link link--text underlined-link">
+              Refresh
+            </button>
+          </div>
+        </pickup-availability-preview>
+      </template>
+    </pickup-availability>
+
+    <script src="https://vinodcookware.com/cdn/shop/t/27/assets/pickup-availability.js?v=78418059211521962961785320756" defer="defer"></script></div>
+
+
+
+<div style="margin-top:16px;">
+<p style="font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin:0 0 12px 0;">Best For</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;">
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Omelette</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Stir Fry</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Shallow Fry</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Cutlets</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Tikka</span>
+
+
+
+
+<span style="display:inline-block;padding:8px 18px;font-size:13px;font-weight:300;border:1.5px solid #B71C1C;background:transparent;color:#1A1A1A;">Sautéing</span>
+
+
+</div>
+</div>
+
+<div style="display:flex;align-items:center;gap:10px;padding:16px 0;border-top:1px solid #e5e5e5;">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 4v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+<span><strong>Free Shipping On all orders over ₹500</strong> </span>
+</div>
+
+<script src="https://vinodcookware.com/cdn/shop/t/27/assets/share.js?v=13024540447964430191785320754" defer="defer"></script>
+
+<share-button id="Share-template--20367686369433__main" class="share-button quick-add-hidden" >
+  <button class="share-button__button hidden">
+    <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"/><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"/></svg>
+</span>
+    Share
+  </button>
+  <details id="Details-share-template--20367686369433__main">
+    <summary class="share-button__button">
+      <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"/><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"/></svg>
+</span>
+      Share
+    </summary>
+    <div class="share-button__fallback motion-reduce">
+      <div class="field">
+        <span id="ShareMessage-template--20367686369433__main" class="share-button__message hidden" role="status"> </span>
+        <input
+          type="text"
+          class="field__input"
+          id="ShareUrl-template--20367686369433__main"
+          value="/products/vinod-zest-frypan?variant=41870079656089"
+          placeholder="Link"
+          onclick="this.select();"
+          readonly
+        >
+        <label class="field__label" for="ShareUrl-template--20367686369433__main">Link</label>
+      </div>
+      <button class="share-button__close hidden">
+        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"/></svg>
+</span>
+        <span class="visually-hidden">Close share</span>
+      </button>
+      <button class="share-button__copy">
+        <span class="svg-wrapper"><svg
+  class="icon icon-clipboard"
+  width="11"
+  height="13"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  viewBox="0 0 11 13"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M2 1a1 1 0 011-1h7a1 1 0 011 1v9a1 1 0 01-1 1V1H2zM1 2a1 1 0 00-1 1v9a1 1 0 001 1h7a1 1 0 001-1V3a1 1 0 00-1-1H1zm0 10V3h7v9H1z" fill="currentColor"/>
+</svg>
+</span>
+        <span class="visually-hidden">Copy link</span>
+      </button>
+    </div>
+  </details>
+</share-button>
+
+<a href="/products/vinod-zest-frypan" class="link product__view-details animate-arrow">
+            View full details
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg>
+</a>
+        </section>
+      </div>
+    </div>
+
+    
+
+<product-modal id="ProductModal-template--20367686369433__main" class="product-media-modal media-modal">
+  <div
+    class="product-media-modal__dialog color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94 gradient"
+    role="dialog"
+    aria-label="Media gallery"
+    aria-modal="true"
+    tabindex="-1"
+  >
+    <button
+      id="ModalClose-template--20367686369433__main"
+      type="button"
+      class="product-media-modal__toggle"
+      aria-label="Close"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"/></svg>
+
+    </button>
+
+    <div
+      class="product-media-modal__content color-scheme-acabaa66-f535-4aa3-bbfc-1cfb352d5d94 gradient"
+      role="document"
+      aria-label="Media gallery"
+      tabindex="0"
+    >
+<img
+    class="global-media-settings global-media-settings--no-shadow product__media-item--variant"
+    srcset="https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=550 550w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=1100 1100w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=1445 1445w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=1680 1680w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=2048 2048w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=2200 2200w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=2890 2890w,//vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244 3000w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244&width=1445"
+    alt="Vinod Zest Non Stick Fry Pan"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="30199460823193"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&width=550 550w,//vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&width=1100 1100w,//vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&width=1445 1445w,//vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244 1500w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/VinodNonStickFryPan_7ae9373a-57ec-4a4b-b0bb-450560baf27f.jpg?v=1754127244&width=1445"
+    alt="Vinod Zest Non Stick Fry Pan"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="30199460954265"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&width=550 550w,//vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&width=1100 1100w,//vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&width=1445 1445w,//vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244 1500w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/NoGreaseBuildUpNonStickFrypan.jpg?v=1754127244&width=1445"
+    alt="Vinod Zest Non Stick Fry Pan"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="30199460921497"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&width=550 550w,//vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&width=1100 1100w,//vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&width=1445 1445w,//vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244 1500w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/SturdyandDurableTripleRivetedHandleofNonStickFryPan.jpg?v=1754127244&width=1445"
+    alt="Vinod Zest Non Stick Fry Pan"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="30199460855961"
+  >
+<img
+    class="global-media-settings global-media-settings--no-shadow"
+    srcset="https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&width=550 550w,//vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&width=1100 1100w,//vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&width=1445 1445w,//vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244 1500w
+    "
+    sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
+    src="https://vinodcookware.com/cdn/shop/files/GasCompatibleNonStickFrypan.jpg?v=1754127244&width=1445"
+    alt="Vinod Zest Non Stick Fry Pan"
+    loading="lazy"
+    width="1100"
+    height="1100"
+    data-media-id="30199460888729"
+  ></div>
+  </div>
+</product-modal>
+
+
+    
+<script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-modal.js?v=116616134454508949461785320754" defer="defer"></script>
+      <script src="https://vinodcookware.com/cdn/shop/t/27/assets/media-gallery.js?v=183153276817008820251786532056" defer="defer"></script><script src="https://vinodcookware.com/cdn/shop/t/27/assets/product-gallery-autoplay.js?v=113681035861588400431788191064" defer="defer"></script><script type="application/ld+json">
+      {"@context":"http:\/\/schema.org\/","@id":"\/products\/vinod-zest-frypan#product","@type":"ProductGroup","brand":{"@type":"Brand","name":"Vinod Cookware India Pvt. Ltd."},"category":"Frying Pans","description":"Presenting the Vinod - non stick frypan, perfect for preparing tasty meals for family and friends. This frypan is an ideal cooking partner as it is great for making delicious omelettes, sautéing vegetables, shallow frying and more. The non-stick coating ensures that you use minimal oil. The thick aluminium helps you cook food without burning and is extremely durable. The handle is heat resistant and has three rivets for better grip.\nThe handle offers convenient hanging-storage options. As it is non-stick grease doesn't build up, making it easy to clean it. A soft sponge with some soapy water is enough. Additionally, because of its scratch -resistant coating, you can use metal spoons without peeling the external coating off. This frypan is gas stove compatible. It is free from PFOA, heavy metals and harmful chemicals. \nAdditional Information\n\n\n\nBase\nGas Compatible\n\n\nMaterial\nNon Stick\n\n\nDishwasher Safe\nYes\n\n\nPackage Content (1.U)\n1 N. Frypan\n\n\nWarranty Details\n12 Months Warranty\n\n\nThickness\n 3 mm\n\n\nWeight (kg.)\n\n 18 cm - 0.388\n 20 cm -  0.471\n 22 cm -  0.572\n 24 cm  - 0.637\n 26 cm - 0.720\n 28 cm  - 0.771\n\n\n\nDimension (cm.)\n \n 18 cm (L x W x H) - 34 x 18 x 3.5\n 20 cm (L x W x H) - 36 x 20 x 3.5\n 22 cm (L x W x H) - 41.2 x 22 x 6\n 24 cm (L x W x H) - 42.5 x 24 x 4.5\n 26 cm (L x W x H) - 44 x 26 x 5\n 28 cm (L x W x H) - 46.5 x 28 x 4.5\n\n\n\nManufactured By\nVinod Cookware, S No. 13\/2 , 14 \u0026amp; 51\/1, Village : Shelvali Taluka - Palghar Thane, Maharashtra 401404. \n\n\n\nCountry of Origin \nIndia\n\n\n","hasVariant":[{"@id":"\/products\/vinod-zest-frypan?variant=41870079623321#variant","@type":"Product","gtin":"827016066093","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244\u0026width=1920","name":"Vinod Zest Non-Stick Frypan - 18 cm","offers":{"@id":"\/products\/vinod-zest-frypan?variant=41870079623321#offer","@type":"Offer","availability":"http:\/\/schema.org\/InStock","price":"632.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan?variant=41870079623321"},"sku":"ZFP18"},{"@id":"\/products\/vinod-zest-frypan?variant=41870079656089#variant","@type":"Product","gtin":"827016060558","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244\u0026width=1920","name":"Vinod Zest Non-Stick Frypan - 20 cm","offers":{"@id":"\/products\/vinod-zest-frypan?variant=41870079656089#offer","@type":"Offer","availability":"http:\/\/schema.org\/InStock","price":"644.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan?variant=41870079656089"},"sku":"ZFP20"},{"@id":"\/products\/vinod-zest-frypan?variant=42156149473433#variant","@type":"Product","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244\u0026width=1920","name":"Vinod Zest Non-Stick Frypan - 22 cm","offers":{"@id":"\/products\/vinod-zest-frypan?variant=42156149473433#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"770.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan?variant=42156149473433"},"sku":"ZFP22"},{"@id":"\/products\/vinod-zest-frypan?variant=41870079688857#variant","@type":"Product","gtin":"827016060565","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244\u0026width=1920","name":"Vinod Zest Non-Stick Frypan - 24 cm","offers":{"@id":"\/products\/vinod-zest-frypan?variant=41870079688857#offer","@type":"Offer","availability":"http:\/\/schema.org\/InStock","price":"854.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan?variant=41870079688857"},"sku":"ZFP24"},{"@id":"\/products\/vinod-zest-frypan?variant=41870079721625#variant","@type":"Product","gtin":"827016060572","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244\u0026width=1920","name":"Vinod Zest Non-Stick Frypan - 26 cm","offers":{"@id":"\/products\/vinod-zest-frypan?variant=41870079721625#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"1080.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan?variant=41870079721625"},"sku":"ZFP26"},{"@id":"\/products\/vinod-zest-frypan?variant=41870079754393#variant","@type":"Product","gtin":"827016060589","image":"https:\/\/vinodcookware.com\/cdn\/shop\/files\/NonStickFrypanFreefromPFOA_HeavyMetalsandHarmfulChemicals.jpg?v=1754127244\u0026width=1920","name":"Vinod Zest Non-Stick Frypan - 28 cm","offers":{"@id":"\/products\/vinod-zest-frypan?variant=41870079754393#offer","@type":"Offer","availability":"http:\/\/schema.org\/OutOfStock","price":"1022.00","priceCurrency":"INR","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan?variant=41870079754393"},"sku":"ZFP28"}],"name":"Vinod Zest Non-Stick Frypan","productGroupID":"7309123747993","url":"https:\/\/vinodcookware.com\/products\/vinod-zest-frypan"}
+    </script>
+  </div>
+</product-info>
+
+
+</section>

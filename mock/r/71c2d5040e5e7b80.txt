@@ -1,0 +1,210 @@
+<div id="shopify-section-predictive-search" class="shopify-section">
+
+  <div id="predictive-search-results" role="listbox"><div
+        id="predictive-search-results-groups-wrapper"
+        class="predictive-search__results-groups-wrapper"
+      ><div class="predictive-search__result-group"><div>
+        <h2 id="predictive-search-queries" class="predictive-search__heading text-body caption-with-letter-spacing">Suggestions</h2>
+        <ul
+          id="predictive-search-results-queries-list"
+          class="predictive-search__results-list list-unstyled"
+          role="group"
+          aria-labelledby="predictive-search-queries"
+        ><li
+              id="predictive-search-option-query-1"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=pressure+cooker&_pos=1&_psq=cooker&_psid=3a5e770ca&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="pressure cooker"
+                  >
+                    <span>pressure </span><mark>cooker</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-2"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=cooker&_pos=2&_psq=cooker&_psid=3a5e770ca&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="cooker"
+                  >
+                    <mark>cooker</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-3"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=stainless+steel+pressure+cooker&_pos=3&_psq=cooker&_psid=3a5e770ca&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="stainless steel pressure cooker"
+                  >
+                    <span>stainless steel pressure </span><mark>cooker</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-4"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=triply+pressure+cooker&_pos=4&_psq=cooker&_psid=3a5e770ca&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="triply pressure cooker"
+                  >
+                    <span>triply pressure </span><mark>cooker</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-query-5"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/search?q=vinod+platinum+triply+pressure+cooker&_pos=5&_psq=cooker&_psid=3a5e770ca&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p
+                    class="predictive-search__item-heading predictive-search__item-query-result h5"
+                    aria-label="vinod platinum triply pressure cooker"
+                  >
+                    <span>vinod platinum triply pressure </span><mark>cooker</mark>
+                  </p>
+                </div>
+              </a>
+            </li><li
+              id="predictive-search-option-collection-1"
+              class="predictive-search__list-item"
+              role="option"
+              aria-selected="false"
+            >
+              <a href="/collections/pressure-cookers?_pos=1&_psq=cooker&_psid=3a5e770ca&_ss=e" class="predictive-search__item link link--text" tabindex="-1">
+                <div class="predictive-search__item-content predictive-search__item-content--centered">
+                  <p class="predictive-search__item-heading h5">Stainless Steel Pressure Cookers</p>
+                </div>
+              </a>
+            </li></ul>
+      </div></div><div class="predictive-search__result-group"><div>
+            <h2
+              id="predictive-search-products"
+              class="predictive-search__heading text-body caption-with-letter-spacing"
+            >Products</h2>
+            <ul
+              id="predictive-search-results-products-list"
+              class="predictive-search__results-list list-unstyled"
+              role="group"
+              aria-labelledby="predictive-search-products"
+            ><li
+                  id="predictive-search-option-product-1"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-18-8-splendid-plus-pressure-cooker?_pos=1&_psq=cooker&_psid=3a5e770ca&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/Festive_Stainless_Pressure_Cooker_Kitchen.png?v=1791975984&width=150"
+                        alt="Vinod 18/8 Stainless Steel Splendid Plus Pressure Cooker"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod 18/8 Stainless Steel Splendid Plus Pressure Cooker</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-2"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-platinum-triply-outer-lid-pressure-cooker?_pos=2&_psq=cooker&_psid=3a5e770ca&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/Festive_pressure_cooker_warmly_framed.png?v=1791975413&width=150"
+                        alt="Vinod Platinum Triply Stainless Steel Pressure Cooker"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Platinum Triply Stainless Steel Outer Lid Pressure Cooker (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-3"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-18-8-outer-lid-pressure-cooker?_pos=3&_psq=cooker&_psid=3a5e770ca&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/Mirror_Steel_Cooker_in_Festive_Kitchen-6.png?v=1791976494&width=150"
+                        alt="Vinod 18/8 Stainless Steel Outer Lid Pressure Cooker"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod 18/8 Stainless Steel Outer Lid Pressure Cooker (Induction Friendly)</p></div>
+                  </a>
+                </li><li
+                  id="predictive-search-option-product-4"
+                  class="predictive-search__list-item"
+                  role="option"
+                  aria-selected="false"
+                >
+                  <a
+                    href="/products/vinod-europa-handi-pressure-cooker?_pos=4&_psq=cooker&_psid=3a5e770ca&_ss=e"
+                    class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
+                    tabindex="-1"
+                  ><img
+                        class="predictive-search__image"
+                        src="https://vinodcookware.com/cdn/shop/files/Festive_Vinod_Pressure_Cooker_Glow.png?v=1791975651&width=150"
+                        alt="Vinod Europa Stainless Steel Handi Shape Inner Lid Pressure Cooker (Induction Friendly)"
+                        width="50"
+                        height="50.0"
+                      ><div class="predictive-search__item-content predictive-search__item-content--centered"><p class="predictive-search__item-heading h5">Vinod Europa Stainless Steel Handi Inner Lid Pressure Cooker (Induction Friendly)</p></div>
+                  </a>
+                </li></ul>
+          </div></div></div>
+
+<div class="predictive-search__loading-state">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg>
+
+</div>
+<div id="predictive-search-option-search-keywords" class="predictive-search__search-for-button">
+      <button
+        class="predictive-search__item predictive-search__item--term link link--text h5 animate-arrow"
+        tabindex="-1"
+        role="option"
+        aria-selected="false"
+      >
+        <span data-predictive-search-search-for-text>Search for “cooker”</span>
+        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+
+  <span class="hidden" data-predictive-search-live-region-count-value>
+    10 results: 6 suggestions, 4 products
+  </span></div>
