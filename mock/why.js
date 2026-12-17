@@ -23,12 +23,14 @@
     '.kwb-cta{display:flex;gap:10px;flex-wrap:wrap}',
     '.kwb-cta a{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}',
     '.kwb-cta .p{background:rgb(' + RED + ');color:#fff}.kwb-cta .s{border:1.5px solid rgb(' + RED + ');color:rgb(' + RED + ');background:#fff}',
-    '.kwb-pil{display:grid;grid-template-columns:1fr 1fr;gap:14px}',
-    '.kwb-pil div{background:#fff;border:1px solid #efdfdb;border-radius:16px;padding:18px}',
-    '.kwb-pil i{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(' + RED + ',.08);color:rgb(' + RED + ');margin-bottom:10px}',
-    '.kwb-pil svg{width:22px;height:22px}',
-    '.kwb-pil b{display:block;font-size:15.5px;margin-bottom:4px}',
-    '.kwb-pil p{margin:0;font-size:13.5px;line-height:1.5;color:#5b504a}',
+    '.kwb-trk{display:grid;grid-template-columns:1fr 1fr;gap:14px}',
+    '.kwb-dup{display:none!important}',
+    '@keyframes kwbm{from{transform:translateX(0)}to{transform:translateX(-50%)}}',
+    '.kwb-trk>div{background:#fff;border:1px solid #efdfdb;border-radius:16px;padding:18px}',
+    '.kwb-trk i{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(' + RED + ',.08);color:rgb(' + RED + ');margin-bottom:10px}',
+    '.kwb-trk svg{width:22px;height:22px}',
+    '.kwb-trk b{display:block;font-size:15.5px;margin-bottom:4px}',
+    '.kwb-trk p{margin:0;font-size:13.5px;line-height:1.5;color:#5b504a}',
     /* collection block */
     '.kwc{max-width:1240px;margin:22px auto 6px;padding:0 20px}',
     '.kwc-box{border:1px solid #efdfdb;border-radius:18px;background:linear-gradient(180deg,rgba(' + RED + ',.04),#fff 70%);padding:22px 24px}',
@@ -54,7 +56,12 @@
     '@media (max-width:989px){.kwb{grid-template-columns:1fr;gap:24px}}',
     '@media (max-width:749px){',
     '.kwb-q{display:none}.kwb h2{font-size:24px}.kwb-lead{font-size:14.5px}.kwb-stats{grid-template-columns:repeat(2,1fr)}.kwb-stats b{font-size:22px}',
-    '.kwb-pil{grid-template-columns:1fr 1fr;gap:10px}.kwb-pil div{padding:14px}.kwb-pil b{font-size:14px}.kwb-pil p{font-size:12.5px}',
+    '.kwb-pil{overflow:hidden;margin:0 -16px}',
+    '.kwb-trk{display:flex;width:max-content;gap:0;animation:kwbm 26s linear infinite}',
+    '.kwb-pil:active .kwb-trk{animation-play-state:paused}',
+    '.kwb-trk>div{flex:0 0 220px;margin-right:10px;padding:14px}.kwb-trk b{font-size:14px}.kwb-trk p{font-size:12.5px}',
+    '.kwb-dup{display:block!important}',
+    '@media (prefers-reduced-motion:reduce){.kwb-trk{animation:none}.kwb-pil{overflow-x:auto}}',
     '.kwb-cta a{flex:1}',
     '.kwc{padding:0 14px;margin-top:14px}.kwc-box{padding:16px 14px}.kwc h2{font-size:18px}.kwc-top{flex-direction:column;align-items:flex-start;gap:6px}',
     '.kwc-r{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:10px;margin:0 -14px;padding:0 14px}',
@@ -85,18 +92,19 @@
   function brand() {
     var slot = document.getElementById('kh-brand-slot'); if (!slot || slot.dataset.done) return;
     slot.dataset.done = '1';
+    var PIL =
+      '<div><i>' + I.india + '</i><b>Made for Indian cooking</b><p>Designed around dal, tadka, rotis and biryani, not a European test kitchen.</p></div>' +
+      '<div><i>' + I.lab + '</i><b>Engineered in our own lab</b><p>An in-house R&amp;D team tests every base, coating and lid before it reaches you.</p></div>' +
+      '<div><i>' + I.leaf + '</i><b>Toxin-free and healthy</b><p>Triply steel, cast iron and safer coatings, so you cook with less oil and zero worry.</p></div>' +
+      '<div><i>' + I.shield + '</i><b>Built to last, backed by us</b><p>Warranty against manufacturing defects, spare parts on the site and real customer care.</p></div>';
     slot.innerHTML = '<div class="kwy kwb"><div>' +
       '<span class="kwb-eb">Why Vinod</span><h2>Built for the way India cooks</h2>' +
       '<p class="kwb-lead">Since 1962, Vinod has made cookware for the Indian kitchen: the pressure of a daily dal, the heat of a proper tadka, the patience of a biryani. Triply-bonded bases, toxin-free coatings and heat distribution designed for Indian cooking, made to last for years.</p>' +
       '<p class="kwb-q">"Our goal has never been to be the biggest. It\'s been to make things a little better today than they were yesterday."<small>Vinod Cookware</small></p>' +
       '<div class="kwb-stats"><div><b>60+</b><span>years of cookware, since 1962</span></div><div><b>80 Lakh+</b><span>Indian families</span></div><div><b>500+</b><span>retailers across India</span></div><div><b>12</b><span>R&amp;D engineers, in-house lab</span></div></div>' +
       '<div class="kwb-cta"><a class="p" href="/collections/bestseller-website">Shop bestsellers</a><a class="s" href="/pages/about-us">Our story</a></div></div>' +
-      '<div class="kwb-pil">' +
-      '<div><i>' + I.india + '</i><b>Made for Indian cooking</b><p>Designed around dal, tadka, rotis and biryani, not a European test kitchen.</p></div>' +
-      '<div><i>' + I.lab + '</i><b>Engineered in our own lab</b><p>An in-house R&amp;D team tests every base, coating and lid before it reaches you.</p></div>' +
-      '<div><i>' + I.leaf + '</i><b>Toxin-free and healthy</b><p>Triply steel, cast iron and safer coatings, so you cook with less oil and zero worry.</p></div>' +
-      '<div><i>' + I.shield + '</i><b>Built to last, backed by us</b><p>Warranty against manufacturing defects, spare parts on the site and real customer care.</p></div>' +
-      '</div></div>';
+      '<div class="kwb-pil"><div class="kwb-trk">' + PIL + PIL.replace(/<div>/g, '<div class="kwb-dup" aria-hidden="true">') +
+      '</div></div></div>';
   }
 
   /* ------------------------------------------------------------ collection pages: why buy this category */
