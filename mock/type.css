@@ -15,3 +15,12 @@ html .kh-px small,html .kpl-from{color:var(--k-muted)!important}
 html .kc-cp-save,html .kc-sum-save,html .kh-save{color:var(--k-save)!important}
 html .kvm__tag--off,html .kpc-off,html .kh-pc-off,html .kpl-off,html .krv-off{background:var(--k-save)!important;color:#fff!important;border:0!important;border-radius:999px!important;font-weight:700!important}
 html .kc-up-off{color:var(--k-save)!important;font-weight:700!important}
+/* One CTA shape across the site: Vinod's own square-cornered buttons (Add to cart, sticky bar, Dawn buttons).
+   Applies to every button and button-styled link added by the mockup; badges, chips and progress bars keep their shape. */
+html .kvm__atc,html .kvm__view,html .kvm a.kvm__full,
+html .kc-ck-btn,html .kc-cp-apply,html .kc-rw-got,html .kc-up-btn,html .kc-empty-btn,html .kc-pop-btn,html .kc-cpn-field button,html .kc-cpn-on button,html .kc-up-add,html .kc-up-c button,html .kc-li-move,html .kc-sv-btn,
+html .kbd-btn,html .kcs-b,html .kdl button,html .kdl-btn,html .knm-btn,html .knm button[type=submit],
+html .kh-btn,html .kh-add,html .kh-rv-p button,html .kh-cp-b button,html .kh-sign-row button,html .kh-sign-row input,
+html .kpl-add,html .krv-add,html .ksg-add,html .ksw-code button,html .ksw-pop-go,html .ksw-pop button[type=submit],
+html .kugp-btns button,html .kugp-btns a,html .kwb-cta a,
+html .product-form__submit,html .sticky-atc-button,html .new-launch__add-to-cart,html .button{border-radius:0!important}
