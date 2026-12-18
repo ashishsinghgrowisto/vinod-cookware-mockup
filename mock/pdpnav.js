@@ -38,6 +38,7 @@
     ['Sets', function () { return sec('section-related-by-tag-wrapper'); }],
     ['Details', function () { return sec('section-product-tabs-wrapper'); }],
     ['Reels', function () { return first('#vinod-reels'); }],
+    ['Guide', function () { return first('#kg-pdp'); }],
     ['Reviews', function () { var r = first('.jdgm-review-widget, #judgeme_product_reviews'); return r && (r.closest('.shopify-section') || r); }],
     ['You may also like', function () { return sec('section-new-launch-home-wrapper'); }]
   ];
