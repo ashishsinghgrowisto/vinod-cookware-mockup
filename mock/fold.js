@@ -20,9 +20,26 @@
     'body.kf-pdp .product-section, body.kf-pdp product-info{padding-top:0!important}',
     'body.kf-pdp .section-template--20367686369433__main-padding, body.kf-pdp product-info[class*="__main-padding"]{padding-top:4px!important}',
     'body.kf-pdp media-gallery .thumbnail-slider{display:none!important}',
-    'body.kf-pdp media-gallery .product__media-list .product__media-item{max-height:min(44vh,360px)}',
-    'body.kf-pdp media-gallery .product__media{padding-top:0!important;height:min(44vh,360px)!important}',
+    'body.kf-pdp media-gallery .product__media-list .product__media-item{max-height:min(38vh,320px)}',
+    'body.kf-pdp media-gallery .product__media{padding-top:0!important;height:min(38vh,320px)!important}',
     'body.kf-pdp media-gallery .product__media img{object-fit:contain!important;width:100%!important;height:100%!important;position:absolute;inset:0}',
+    /* vertical rhythm for the first screen: 8px inside a group, 16-20px between groups */
+    'body.kf-pdp .product__info-container > *{margin-top:0!important;margin-bottom:0!important}',
+    'body.kf-pdp .product__info-container > .kf-s-title{margin-top:14px!important}',
+    'body.kf-pdp .product__info-container > .kf-s-price{margin-top:8px!important}',
+    'body.kf-pdp .product__info-container > .kf-s-pp{margin-top:12px!important}',
+    'body.kf-pdp .product__info-container > .kf-s-var{margin-top:18px!important}',
+    'body.kf-pdp .product__info-container > .kf-s-atc{margin-top:16px!important}',
+    'body.kf-pdp .product__info-container > .kf-s-after{margin-top:24px!important}',
+    'body.kf-pdp .product__info-container > .kf-s-after ~ *{margin-top:16px!important}',
+    'body.kf-pdp .product__title{margin:0!important}',
+    'body.kf-pdp .kf-s-price .price{display:flex!important;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0!important}',
+    'body.kf-pdp .kf-s-price .price__container{margin:0!important}',
+    'body.kf-pdp .kf-s-price .price__badge-sale{margin:0!important;padding:2px 7px!important;font-size:11.5px!important;line-height:1.4!important;letter-spacing:.02em}',
+    'body.kf-pdp variant-selects legend, body.kf-pdp variant-selects .form__label{margin:0 0 8px!important;padding:0!important}',
+    'body.kf-pdp variant-selects fieldset{margin:0!important;padding:0!important;border:0!important}',
+    'body.kf-pdp .kf-dots{margin:10px 0 0!important}',
+    'body.kf-pdp .kr-pdp{padding:8px 10px;border-radius:8px;background:#EEF6EF;margin:0!important}',
     /* rating moved onto the main image, bottom-left: ★4.8 (100) */
     'body.kf-pdp .kf-gwrap{position:relative}',
     'body.kf-pdp .product__info-container .shopify-app-block:has(> .jdgm-preview-badge){display:none!important}',
@@ -33,7 +50,7 @@
     'body.kf-pdp .kf-dots i.on{width:18px;border-radius:3px;background:#b71c1c}',
     'body.kf-pdp .product__info-wrapper{padding-top:6px!important}',
     'body.kf-pdp .product__title{margin:0 0 4px!important}',
-    'body.kf-pdp .product__title h1, body.kf-pdp .product__title h2{font-size:19px!important;line-height:1.3!important;margin:0!important;letter-spacing:0!important}',
+    'body.kf-pdp .product__title h1, body.kf-pdp .product__title h2{font-size:18px!important;line-height:1.3!important;margin:0!important;letter-spacing:0!important}',
     'body.kf-pdp .product__info-container > *{margin-top:6px!important;margin-bottom:0!important}',
     'body.kf-pdp .product__info-container .product__sku{display:none!important}',
     'body.kf-pdp .product__info-container .product_note{display:none!important}',
@@ -110,6 +127,17 @@
         gal.appendChild(rb);
       }
     }
+
+    // tag the first-screen blocks so the spacing CSS can give them a steady rhythm
+    var kids = [].slice.call(info.children), tag = function (el, c) { if (el) { while (el.parentElement && el.parentElement !== info) el = el.parentElement; if (el.parentElement === info) el.classList.add(c); } };
+    tag(info.querySelector('.product__title'), 'kf-s-title');
+    tag(info.querySelector('[id^="price-"]'), 'kf-s-price');
+    tag(info.querySelector('.kr-pdp'), 'kf-s-pp');
+    tag(info.querySelector('variant-selects'), 'kf-s-var');
+    tag(info.querySelector('.kqa-row'), 'kf-s-atc');
+    tag(info.querySelector('.kdl'), 'kf-s-after');
+    // hide the old text rating under the title even where :has() is not supported
+    var oldRate = info.querySelector('.jdgm-preview-badge'); if (oldRate) { var ob = oldRate; while (ob.parentElement && ob.parentElement !== info) ob = ob.parentElement; if (document.querySelector('.kf-rate')) ob.style.display = 'none'; }
 
     // prepaid incentive line under the price
     var price = info.querySelector('[id^="price-"]') || (info.querySelector('.price') || {}).parentElement;

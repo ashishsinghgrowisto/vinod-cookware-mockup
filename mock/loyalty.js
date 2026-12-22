@@ -150,7 +150,7 @@
     var amt = pdpPrice(info); if (!amt) return;
     var e = earn(amt), box = info.querySelector('.kr-pdp');
     // one line replaces the prepaid line from fold.js, so the Add to cart button does not move down
-    var html = COIN + '<span><b>Pay online:</b> extra 5% off + <b>' + fmt(e.online) + ' reward points</b> (' + inr(e.online * 100) + ') · COD available</span><button type="button" data-kr-how>How it works</button>';
+    var html = COIN + '<span><b>Pay online:</b> 5% off + <b>' + fmt(e.online) + ' reward points</b></span><button type="button" data-kr-how>How it works</button>';
     var pp = info.querySelector('.kf-pp'); if (pp) pp.style.display = 'none';
     if (!box) {
       box = document.createElement('div'); box.className = 'kr-pdp';
@@ -158,6 +158,7 @@
       if (!anchor) return;
       anchor.parentNode.insertBefore(box, anchor.nextSibling);
     }
+    if (document.body.classList.contains('kf-pdp')) { var bp = box; while (bp.parentElement && bp.parentElement !== info) bp = bp.parentElement; if (bp.parentElement === info) bp.classList.add('kf-s-pp'); }
     if (box.dataset.amt !== String(amt)) { box.dataset.amt = String(amt); box.innerHTML = html; }
   }
 
