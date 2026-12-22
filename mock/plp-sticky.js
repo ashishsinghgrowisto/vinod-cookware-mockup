@@ -164,7 +164,8 @@
     label(); navH(); window.addEventListener('resize', navH); setTimeout(navH, 800);
     // show once the page's own Filter/Sort row has scrolled up out of view; hide while the filter drawer is open
     function upd() {
-      var r = row.getBoundingClientRect(), drawer = document.querySelector('.mobile-facets__disclosure[open], menu-drawer details[open]');
+      var cur = document.querySelector('.facets-container') || row;   // the theme re-renders this row after filtering
+      var r = cur.getBoundingClientRect(), drawer = document.querySelector('details.mobile-facets__disclosure[open]');
       document.body.classList.toggle('kfs-on', r.bottom < 60 && !drawer);
     }
     window.addEventListener('scroll', upd, { passive: true }); setInterval(function () { upd(); label(); dressFilter(); }, 700); setInterval(twoPane, 250); upd(); dressFilter();
