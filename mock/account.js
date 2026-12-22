@@ -78,8 +78,22 @@
     '.ka{max-width:1080px;margin:0 auto;padding:16px 16px 96px;font:14px/1.45 var(--font-body-family,Lato),sans-serif;color:#1a1a1a}',
     '.ka *{box-sizing:border-box}',
     '.ka h1,.ka h2,.ka h3{font-family:var(--font-body-family,Lato),sans-serif;letter-spacing:0}',
-    '.ka-layout{display:block}',
-    '.ka-side{display:none}',
+    '.ka-layout{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;align-items:start}',
+    '.ka-side{position:sticky;top:8px;display:flex;flex-direction:column;background:#fff;border:1px solid #efe3d8;border-radius:14px;overflow:hidden}',
+    '.ka-nav{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;padding:12px 4px;border-top:1px solid #f3ebe3;color:#4a423d;text-decoration:none;font:700 11.5px/1.15 var(--font-body-family,Lato),sans-serif;text-align:center;background:#fff;cursor:pointer;border-left:0;border-right:0;border-bottom:0;width:100%}',
+    '.ka-nav:first-child{border-top:0}',
+    '.ka-nav svg{width:22px;height:22px;color:#8b7f78}',
+    '.ka-nav .l{display:none}',
+    '.ka-nav.is-cur{background:#FDF1EF;color:#B71C1C}.ka-nav.is-cur svg{color:#B71C1C}',
+    '.ka-nav.is-cur::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#B71C1C}',
+    '.ka-nav.is-out{color:#B71C1C}.ka-nav.is-out svg{color:#B71C1C}',
+    '.ka-pane{min-width:0}',
+    '.ka-pane .ka-chips{margin:0 0 12px;padding:0}',
+    '.ka-pane .ka-ord-main img{width:60px;height:60px}',
+    '.ka-pane .ka-acts button,.ka-pane .ka-acts a{font-size:12.5px;padding:11px 4px}',
+    '.ka-pane .ka-policy{grid-template-columns:1fr}',
+    '.ka-pane .ka-ways{grid-template-columns:1fr}',
+    '.ka-pane .ka-2{grid-template-columns:1fr}',
     '.ka-card{background:#fff;border:1px solid #efe3d8;border-radius:14px;padding:14px}',
     '.ka-card+.ka-card,.ka-sec+.ka-sec{margin-top:12px}',
     '.ka-sec h2{margin:0 0 10px;font-size:15px;font-weight:800}',
@@ -88,6 +102,8 @@
     '.ka-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}',
     '.ka-av{flex:none;width:48px;height:48px;border-radius:50%;background:#B71C1C;color:#fff;display:flex;align-items:center;justify-content:center;font:800 18px var(--font-body-family,Lato),sans-serif}',
     '.ka-head h1{margin:0;font-size:19px;line-height:1.25}',
+    '.ka-ptsmini{flex:none;display:flex;flex-direction:column;align-items:center;padding:6px 12px;border-radius:12px;background:linear-gradient(135deg,#B71C1C,#7f1010);color:#fff!important;text-decoration:none;line-height:1.1}',
+    '.ka-ptsmini .kr-coin{width:18px;height:18px;margin-bottom:2px}.ka-ptsmini b{font-size:16px}.ka-ptsmini small{font-size:10.5px;opacity:.85}',
     '.ka-head .ka-mut{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
     /* rewards strip */
     '.ka-pts{display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#B71C1C,#7f1010);color:#fff;border:0}',
@@ -108,9 +124,7 @@
     '.ka-row .ka-chev{width:16px;height:16px;color:#b5aaa2}',
     '.ka-row.is-out{color:#B71C1C}',
     /* view bar */
-    '.ka-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:6px;margin:-16px -16px 12px;padding:10px 12px;background:#FBF3EC;border-bottom:1px solid #efe3d8}',
-    '.ka-bar a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;color:#1a1a1a}',
-    '.ka-bar a svg{width:22px;height:22px}',
+    '.ka-bar{margin:2px 0 10px}.ka-bar a{display:none}',
     '.ka-bar h1{margin:0;font-size:17px;font-weight:800}',
     /* chips */
     '.ka-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 12px;padding:0 16px}.ka-chips::-webkit-scrollbar{display:none}',
@@ -201,11 +215,16 @@
     '.ka-done{text-align:center;padding:10px 0}.ka-done i{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#E8F5EC;color:#1d8a3a;font-size:30px;font-style:normal;font-weight:800;margin-bottom:8px}',
     '@media (min-width:750px){',
     '.ka{padding:28px 20px 70px}',
-    '.ka-layout{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}',
-    '.ka-side{display:block;position:sticky;top:20px}',
-    '.ka-side .ka-row.is-cur{background:#FDF1EF;color:#B71C1C}',
-    '.ka-bar{position:static;margin:0 0 14px;padding:0;background:none;border:0}.ka-bar a{display:none}.ka-bar h1{font-size:22px}',
-    '.ka-hub-only{display:none}',
+    '.ka-layout{grid-template-columns:240px minmax(0,1fr);gap:20px}',
+    '.ka-side{top:20px}',
+    '.ka-nav{flex-direction:row;gap:12px;padding:14px 16px;font-size:14px;text-align:left}',
+    '.ka-nav .s{display:none}.ka-nav .l{display:inline}',
+    '.ka-bar h1{font-size:22px}',
+    '.ka-pane .ka-ord-main img{width:72px;height:72px}',
+    '.ka-pane .ka-acts button,.ka-pane .ka-acts a{font-size:13px}',
+    '.ka-pane .ka-policy{grid-template-columns:repeat(3,1fr)}',
+    '.ka-pane .ka-ways{grid-template-columns:repeat(4,1fr)}',
+    '.ka-pane .ka-2{grid-template-columns:1fr 1fr}',
     '.ka-tiles{grid-template-columns:repeat(6,1fr)}',
     '.ka-ways{grid-template-columns:repeat(4,1fr)}',
     '.ka-sheet{align-items:center}.ka-sheet-p{border-radius:16px}',
@@ -224,6 +243,18 @@
   ];
   function title(v) { return (VIEWS.filter(function (x) { return x[0] === v; })[0] || [0, ''])[1]; }
   function bar(v) { return '<div class="ka-bar"><a href="#" data-ka-home aria-label="Back to my account">' + I.back + '</a><h1>' + title(v) + '</h1></div>'; }
+  var SHORT = { orders: 'Orders', returns: 'Returns', addresses: 'Addresses', rewards: 'Rewards', profile: 'Profile', help: 'Help' };
+  function rail(cur) {
+    return VIEWS.map(function (x) {
+      return '<a class="ka-nav' + (cur === x[0] ? ' is-cur' : '') + '" href="#' + x[0] + '"' + (cur === x[0] ? ' aria-current="page"' : '') + '>' + x[3] + '<span class="s">' + SHORT[x[0]] + '</span><span class="l">' + x[1] + '</span></a>';
+    }).join('') + '<button type="button" class="ka-nav is-out" data-kr-out>' + I.out + '<span class="s">Sign out</span><span class="l">Sign out</span></button>';
+  }
+  function head() {
+    var a = acct(), rs = VR && VR.state ? VR.state() : null;
+    var initials = a.profile.name.split(' ').map(function (w) { return w.charAt(0); }).join('').slice(0, 2).toUpperCase();
+    return '<div class="ka-head"><div class="ka-av">' + esc(initials) + '</div><div style="min-width:0;flex:1"><h1>Hi ' + esc(a.profile.name.split(' ')[0]) + '</h1><span class="ka-mut">' + esc(a.profile.email) + '</span></div>' +
+      (rs ? '<a class="ka-ptsmini" href="#rewards">' + COIN + '<b>' + fmt(rs.balance) + '</b><small>points</small></a>' : '') + '</div>';
+  }
   function menu(cur, side) {
     return '<div class="ka-card ka-menu">' + VIEWS.map(function (x) {
       return '<a class="ka-row' + (cur === x[0] ? ' is-cur' : '') + '" href="#' + x[0] + '">' + x[3] + '<span>' + x[1] + (side ? '' : '<small>' + x[2] + '</small>') + '</span>' + I.chev.replace('<svg', '<svg class="ka-chev"') + '</a>';
@@ -411,12 +442,12 @@
   function view() { var h = location.hash.replace('#', ''); return VIEWS.some(function (x) { return x[0] === h; }) ? h : ''; }
   function render() {
     if (!cust()) { location.replace('/account/login?return_url=/account'); return; }
-    var v = view(), desk = window.innerWidth >= 750;
-    var main = v === 'orders' ? vOrders() : v === 'returns' ? vReturns() : v === 'addresses' ? vAddresses() : v === 'rewards' ? vRewards() : v === 'profile' ? vProfile() : v === 'help' ? vHelp() : vHome();
-    root.innerHTML = '<div class="ka"><div class="ka-layout"><aside class="ka-side">' + menu(v || (desk ? '' : ''), true) + '</aside><main>' + main + '</main></div></div>';
-    document.title = (v ? title(v) + ' – ' : '') + 'My account – Vinod Cookware';
+    var v = view() || 'orders';   // a section is always selected; Orders by default
+    var main = v === 'orders' ? vOrders() : v === 'returns' ? vReturns() : v === 'addresses' ? vAddresses() : v === 'rewards' ? vRewards() : v === 'profile' ? vProfile() : vHelp();
+    root.innerHTML = '<div class="ka">' + head() + '<div class="ka-layout"><nav class="ka-side" aria-label="My account">' + rail(v) + '</nav><div class="ka-pane">' + main + '</div></div></div>';
+    document.title = title(v) + ' – My account – Vinod Cookware';
   }
-  window.addEventListener('hashchange', function () { [].forEach.call(document.querySelectorAll('.ka-sheet'), function (x) { x.close ? x.close() : x.remove(); }); render(); window.scrollTo(0, 0); });
+  window.addEventListener('hashchange', function () { [].forEach.call(document.querySelectorAll('.ka-sheet'), function (x) { x.close ? x.close() : x.remove(); }); render(); var l = root.querySelector('.ka-layout'); if (l && l.getBoundingClientRect().top < 0) window.scrollTo(0, l.getBoundingClientRect().top + scrollY - 8); });
   document.addEventListener('click', function (e) {
     var t = e.target, x;
     if (!root.contains(t) && !t.closest('.ka-sheet')) return;
