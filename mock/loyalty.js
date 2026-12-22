@@ -26,8 +26,9 @@
 
   /* ------------------------------------------------------------ customer + points state */
   function customer() { return read(CUST_KEY, null); }
-  function daysAgo(n) { var d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); }
-  function daysAhead(n) { var d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  function ymd(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function daysAgo(n) { var d = new Date(); d.setDate(d.getDate() - n); return ymd(d); }
+  function daysAhead(n) { var d = new Date(); d.setDate(d.getDate() + n); return ymd(d); }
   function pick(re) { return PRODS.filter(function (p) { return re.test(p.handle) && p.variants.length; })[0]; }
   function seed() {   // demo history for a signed-in preview customer
     var p1 = pick(/triply.*pressure-cooker|pressure-cooker/) || PRODS[0], p2 = pick(/tawa|kadai|kadhai|fry/) || PRODS[1] || PRODS[0];
@@ -260,7 +261,7 @@
     if (t.closest('[data-kr-bday]')) {
       var s = read(RW_KEY, null); if (!s) return;
       s.birthday = '14 Mar'; s.hist.push({ d: new Date().toISOString().slice(0, 10), t: 'Birthday added to profile', p: 100 });
-      write(RW_KEY, s); toast('+100 points added'); account(); return;
+      write(RW_KEY, s); toast('+100 points added'); if (window.VinodAccount) window.VinodAccount.render(); return;
     }
   });
   /* header / footer account links go to My account once signed in */
@@ -269,10 +270,10 @@
     [].forEach.call(document.querySelectorAll('a[href="/account/login"]'), function (a) { a.setAttribute('href', '/account'); });
   }
 
-  window.VinodRewards = { rules: R, earn: earn, usable: usable, redeemFor: redeemFor, using: using, cartHTML: cartHTML, state: state, sheet: sheet, coin: COIN };
+  window.VinodRewards = { tierOf: tierOf, nextTier: nextTier, toast: toast, rules: R, earn: earn, usable: usable, redeemFor: redeemFor, using: using, cartHTML: cartHTML, state: state, sheet: sheet, coin: COIN };
 
   function run() { pdp(); cards(); links(); }
-  function init() { login(); account(); run(); new MutationObserver(function () { clearTimeout(init.t); init.t = setTimeout(run, 120); }).observe(document.body, { childList: true, subtree: true }); }
+  function init() { login(); run(); new MutationObserver(function () { clearTimeout(init.t); init.t = setTimeout(run, 120); }).observe(document.body, { childList: true, subtree: true }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
   document.addEventListener('change', function () { setTimeout(pdp, 80); });
   setInterval(pdp, 900);   // variant changes update the price without a DOM event we can rely on
