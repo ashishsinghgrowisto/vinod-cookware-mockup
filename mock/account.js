@@ -79,7 +79,7 @@
     '.ka *{box-sizing:border-box}',
     '.ka h1,.ka h2,.ka h3{font-family:var(--font-body-family,Lato),sans-serif;letter-spacing:0}',
     '.ka-layout{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;align-items:start}',
-    '.ka-side{position:sticky;top:8px;display:flex;flex-direction:column;background:#fff;border:1px solid #efe3d8;border-radius:14px;overflow:hidden}',
+    '.ka-side{position:sticky;top:var(--ka-top,8px);max-height:calc(100vh - var(--ka-top,8px) - var(--ka-bot,70px));overflow-y:auto;scrollbar-width:none;transition:top .2s;display:flex;flex-direction:column;background:#fff;border:1px solid #efe3d8;border-radius:14px;overflow:hidden}',
     '.ka-nav{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;padding:12px 4px;border-top:1px solid #f3ebe3;color:#4a423d;text-decoration:none;font:700 11.5px/1.15 var(--font-body-family,Lato),sans-serif;text-align:center;background:#fff;cursor:pointer;border-left:0;border-right:0;border-bottom:0;width:100%}',
     '.ka-nav:first-child{border-top:0}',
     '.ka-nav svg{width:22px;height:22px;color:#8b7f78}',
@@ -216,7 +216,7 @@
     '@media (min-width:750px){',
     '.ka{padding:28px 20px 70px}',
     '.ka-layout{grid-template-columns:240px minmax(0,1fr);gap:20px}',
-    '.ka-side{top:20px}',
+    '.ka-side{max-height:none}',
     '.ka-nav{flex-direction:row;gap:12px;padding:14px 16px;font-size:14px;text-align:left}',
     '.ka-nav .s{display:none}.ka-nav .l{display:inline}',
     '.ka-bar h1{font-size:22px}',
@@ -484,6 +484,15 @@
     var c = read(CUST_KEY, {}); c.first_name = a.profile.name.split(' ')[0]; c.email = a.profile.email || c.email; write(CUST_KEY, c);
     render();
   }, true);
+  // keep the left menu stuck just below the site header (which can hide/show on scroll) and above the footer nav
+  function stick() {
+    var h = document.querySelector('sticky-header, .section-header, .shopify-section-header-sticky'), bottom = 0;
+    if (h) { var r = h.getBoundingClientRect(); bottom = Math.max(0, r.bottom); }
+    var fn = document.querySelector('.kfn'), fb = fn && getComputedStyle(fn).display !== 'none' ? fn.getBoundingClientRect().height : 0;
+    document.documentElement.style.setProperty('--ka-top', Math.round(bottom + 8) + 'px');
+    document.documentElement.style.setProperty('--ka-bot', Math.round(fb + 12) + 'px');
+  }
+  window.addEventListener('scroll', stick, { passive: true }); window.addEventListener('resize', stick); setInterval(stick, 500);
   window.VinodAccount = { render: render };
-  render();
+  render(); stick();
 })();
