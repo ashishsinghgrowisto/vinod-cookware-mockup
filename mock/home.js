@@ -597,6 +597,12 @@
   X.brand = '<section class="kh-sec kh-sec--cream" id="kh-brand" aria-label="Why Vinod"><div class="kh-in"><div id="kh-brand-slot"></div></div></section>';
 
   ['tech', 'cmp', 'iron', 'tawa', 'rec'].forEach(function (k) { X['kl_' + k] = '<section class="kh-sec' + (k === 'cmp' || k === 'tawa' ? ' kh-sec--cream' : '') + '" id="kl-' + k + '"><div class="kh-in"><div id="kl-' + k + '-slot"></div></div></section>'; });
+  // one tabbed "Choose right" block instead of five long learn sections (keeps the home page short)
+  var LT = [['tech', 'Our technology'], ['cmp', 'Cast iron vs triply vs non-stick'], ['tawa', 'Choose a tawa'], ['iron', 'Cast iron'], ['rec', 'Cook along']];
+  X.learn = '<section class="kh-sec kh-sec--cream" id="kl-learn" aria-label="Choose the right cookware"><div class="kh-in">' +
+    head('Choose the right cookware', 'Quick guides from Vinod\'s kitchen: pick a topic.', '<a class="kh-link" href="/blogs/articles">All guides</a>', 'Buying guide') +
+    '<div class="kl-tabs" role="tablist">' + LT.map(function (t, i) { return '<button type="button" role="tab" class="kh-tab" data-kl-tab="' + t[0] + '" aria-selected="' + (i ? 'false' : 'true') + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+    LT.map(function (t, i) { return '<div class="kl-pane" data-kl-pane="' + t[0] + '"' + (i ? ' hidden' : '') + '><div id="kl-' + t[0] + '-slot"></div></div>'; }).join('') + '</div></section>';
 
   // FAQ
   var FAQ = [
@@ -631,7 +637,9 @@
   var hero = own(/__slideshow_/), marquee = own(/__marquee_/), matCards = own(/__category_cards_/), news = [].slice.call(main.children).filter(function (s) { return /__new_launch_home_/.test(s.id || ''); });
   var bestOld = news.filter(function (s) { return /bestseller/i.test(s.textContent.slice(0, 400)); })[0], newArr = news.filter(function (s) { return s !== bestOld; })[0];
   var collage = own(/__collage_/), reviews = own(/__premium_reviews_/), insta = [].slice.call(main.children).filter(function (s) { return s.querySelector && s.querySelector('[id*="instafeed"]'); })[0];
-  var ORDER = [hero, marquee, 'cats', 'best', 'brand', 'kl_tech', newArr, 'needs', 'kl_cmp', 'ranges', 'kl_iron', 'kl_tawa', 'sets', 'proof', 'kl_rec', 'gift', 'ugc', insta, 'faq', 'sign'];
+  // data-led order (Clarity: 56% leave before 15% of the page) → products and sets first, story and guides after
+  var ORDER = [hero, marquee, 'cats', 'best', 'sets', 'brand', newArr, 'proof', 'learn', 'gift', 'ugc', 'faq', 'sign'];
+  if (insta) insta.classList.add('kh-hide');
   [matCards, bestOld, reviews, collage].forEach(function (s) { if (s) s.classList.add('kh-hide'); });
   var anchor = hero || main.firstElementChild;
   main.insertBefore(wrap, anchor);
@@ -755,4 +763,14 @@
   /* recently viewed (recent.js) sits above the reassurance strip */
   function placeRecent() { var rv = document.querySelector('.krv'); if (rv && as && rv.nextElementSibling !== as) as.parentNode.insertBefore(rv, as); }
   document.addEventListener('DOMContentLoaded', placeRecent); window.addEventListener('load', placeRecent);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-kl-tab]'); if (!b) return;
+    var box = b.closest('#kl-learn'); if (!box) return;
+    box.querySelectorAll('[data-kl-tab]').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    box.querySelectorAll('[data-kl-pane]').forEach(function (p) { p.hidden = p.dataset.klPane !== b.dataset.klTab; });
+  });
+  var klst = document.createElement('style');
+  klst.textContent = '.kl-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}.kl-tabs::-webkit-scrollbar{display:none}.kl-tabs .kh-tab{flex:0 0 auto;white-space:nowrap}' +
+    '#kl-learn .kl-pane > div > section, #kl-learn .kl-pane .kh-sec{padding-top:0!important;padding-bottom:0!important;background:none!important}';
+  document.head.appendChild(klst);
 })();

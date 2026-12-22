@@ -62,7 +62,16 @@
   }
 
   /* ------------------------------------------------------------ cart model (same storage as the shim) */
+  /* auto-apply the best valid coupon (unless the shopper removed one); re-picks while it is auto */
+  function autoBest() {
+    var r = raw(), items = M.cart().items; if (r.noAuto || !items.length) return;
+    if (r.coupon && !r.auto) return;
+    var b = COUPONS.map(function (x) { return { c: x, e: evalCoupon(x, items) }; }).filter(function (x) { return x.e.ok; }).sort(function (a, b) { return b.e.amount - a.e.amount; })[0];
+    var code = b ? b.c.code : null;
+    if (code !== (r.coupon || null)) { r.coupon = code; r.auto = code ? 1 : 0; write(CART_KEY, r); }
+  }
   function cart() {
+    autoBest();
     var c = raw(), cj = M.cart(), items = cj.items;
     var ev = c.coupon ? evalCoupon(c.coupon, items) : null, disc = ev && ev.ok ? ev.amount : 0;
     var sub = cj.total_price, total = sub - disc;
@@ -70,7 +79,7 @@
       var p = P[t.handle], v = p.variants[0];
       return { gift: t.label, title: p.title, handle: p.handle, image: v.featured_image || p.images[0], value: cents(v.price) };
     }) : [];
-    return { items: items, count: cj.item_count, sub: sub, disc: disc, total: total, coupon: c.coupon || null, ev: ev, note: c.note || '', gifts: gifts };
+    return { items: items, count: cj.item_count, sub: sub, disc: disc, total: total, auto: !!c.auto, coupon: c.coupon || null, ev: ev, note: c.note || '', gifts: gifts };
   }
   function setQty(line, q) {
     var c = raw(); if (!c.items[line]) return;
@@ -82,7 +91,7 @@
     if (ex) ex.quantity += q || 1; else c.items.push({ id: +id, quantity: q || 1, properties: {} });
     write(CART_KEY, c); changed();
   }
-  function setCoupon(code) { var c = raw(); c.coupon = code || null; write(CART_KEY, c); }
+  function setCoupon(code) { var c = raw(); c.coupon = code || null; c.auto = 0; if (code) c.noAuto = 0; write(CART_KEY, c); }
   function setNote(n) { var c = raw(); c.note = n; write(CART_KEY, c); }
   function changed() {
     var cj = M.cart();
@@ -210,7 +219,7 @@
   function couponHTML(c) {
     var n = COUPONS.filter(function (x) { return evalCoupon(x, c.items).ok; }).length, ev = c.ev;
     var head = c.coupon
-      ? '<div class="kc-cpn-on' + (ev && ev.ok ? '' : ' is-warn') + '">' + I.tag + '<div><b>' + esc(c.coupon) + '</b> ' + (ev && ev.ok ? 'applied<small>You save ' + money(ev.amount) + '</small>' : 'not applied<small>' + esc(ev ? ev.reason : '') + '</small>') + '</div><button type="button" data-cpn-remove>Remove</button></div>'
+      ? '<div class="kc-cpn-on' + (ev && ev.ok ? '' : ' is-warn') + '">' + I.tag + '<div><b>' + esc(c.coupon) + '</b> ' + (ev && ev.ok ? (c.auto ? 'auto-applied · best offer' : 'applied') + '<small>You save ' + money(ev.amount) + (c.auto ? ' · no code to type at checkout' : '') + '</small>' : 'not applied<small>' + esc(ev ? ev.reason : '') + '</small>') + '</div><button type="button" data-cpn-remove>Remove</button></div>'
       : '<div class="kc-cpn-field">' + I.tag + '<input type="text" data-cpn-input placeholder="' + (n ? 'Tap to view ' + n + ' coupon' + (n > 1 ? 's' : '') + ' or enter code' : 'Tap to view coupons or enter code') + '" autocomplete="off" autocapitalize="characters" aria-label="Coupon code. Focus to see available coupons" aria-expanded="false" aria-controls="kc-cpn-list"><button type="button" data-cpn-go>Apply</button></div>';
     return '<div class="kc-cpn" data-kc-cpn>' + head + '<div class="kc-cpn-err" role="alert"></div>' +
       '<div class="kc-cpn-list" id="kc-cpn-list" role="dialog" aria-label="Available coupons" hidden><div class="kc-cpn-lh"><b>Available coupons</b><button type="button" data-cpn-close aria-label="Close">×</button></div><div class="kc-cpn-cards">' + couponCards(c) + '</div></div></div>';
@@ -271,6 +280,7 @@
       '<div class="kc-note"><button type="button" class="kc-note-t" data-note-toggle aria-expanded="' + (c.note ? 'true' : 'false') + '">' + I.note + '<span>Leave a note with order</span>' + I.chev + '</button>' +
       '<textarea class="kc-note-in" data-note placeholder="Gift message or delivery instructions" aria-label="Order note"' + (c.note ? '' : ' hidden') + '>' + esc(c.note) + '</textarea></div>' +
       summaryHTML(c, saved) +
+      '<div class="kc-pp">' + I.tag + '<span><b>Pay online & save an extra 5%</b> on UPI, cards or netbanking at checkout. Cash on Delivery available.</span></div>' +
       '<div class="kc-ck"><button type="button" class="kc-ck-tot" data-sum-toggle aria-expanded="false" aria-controls="kc-sum"><span class="kc-ck-l">Total <i aria-hidden="true">i</i></span><b>' + money(c.total) + '</b>' +
       (saved > 0 ? '<span class="kc-ck-s">You save ' + money(saved) + '</span>' : '<span class="kc-ck-s is-mut">Tax incl. · view details</span>') + '</button>' +
       '<button type="button" class="kc-ck-btn" data-checkout>' + I.bag + '<span>Checkout</span></button></div></div>';
@@ -386,7 +396,7 @@
     if ((el = t.closest('[data-cpn-close]'))) { openList(box, false); return; }
     if ((el = t.closest('[data-cpn-go]'))) { tryApply((box.querySelector('[data-cpn-input]') || {}).value, box); return; }
     if ((el = t.closest('[data-cpn-apply]'))) { tryApply(el.getAttribute('data-cpn-apply'), box); return; }
-    if ((el = t.closest('[data-cpn-remove]'))) { setCoupon(null); render(); toast('Coupon removed'); return; }
+    if ((el = t.closest('[data-cpn-remove]'))) { var rr = raw(); rr.coupon = null; rr.auto = 0; rr.noAuto = 1; write(CART_KEY, rr); render(); toast('Coupon removed'); return; }
     if ((el = t.closest('[data-sum-toggle]'))) { var s = root.querySelector('#kc-sum'); sumOpen(s && s.hidden); return; }
     if ((el = t.closest('[data-sum-close]'))) { sumOpen(false); return; }
     if ((el = t.closest('[data-note-toggle]'))) { var ta = root.querySelector('[data-note]'), on = ta.hidden; ta.hidden = !on; el.setAttribute('aria-expanded', on ? 'true' : 'false'); if (on) ta.focus(); return; }

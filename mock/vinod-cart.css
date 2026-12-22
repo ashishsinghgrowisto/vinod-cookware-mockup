@@ -310,3 +310,5 @@ html.kc-lock,html.kc-lock body{overflow:hidden!important}
 /* Dawn hides every empty div (div:empty{display:none}): bring back the mockup's empty layout divs */
 html .kc .kc-bg,html .kvm .kvm__backdrop,html .kc-rw .kc-rw-fill,html .kc-rw-track .kc-rw-fill,html .ksw-pop .ksw-pop-img{display:block}
 @media (max-width:767px){html .kvm .kvm__handle{display:block}}
+
+.kc-pp{display:flex;gap:8px;align-items:flex-start;margin:8px 0 6px;padding:8px 10px;border-radius:8px;background:#eef7ef;color:#1d5b2a;font-size:12.5px;line-height:1.35}.kc-pp svg{width:16px;height:16px;flex:0 0 16px;margin-top:1px}.kc-pp b{font-weight:700}
