@@ -3,10 +3,6 @@
  "trailingSlash": false,
  "redirects": [
   {
-   "source": "/account",
-   "destination": "/account/login"
-  },
-  {
    "source": "/cart",
    "destination": "/?cart=open"
   }

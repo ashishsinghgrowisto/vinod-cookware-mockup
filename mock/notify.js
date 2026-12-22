@@ -152,7 +152,7 @@
     Customer.signIn(email, String(fd.get('customer[first_name]') || ''));
     var back = new URLSearchParams(location.search).get('return_url');
     toast('Signed in as ' + email + ' (preview)');
-    setTimeout(function () { location.href = back && back.charAt(0) === '/' ? back : '/'; }, 900);
+    setTimeout(function () { location.href = back && back.charAt(0) === '/' ? back : '/account'; }, 900);
   }, true); // capture: runs before after.js's "disabled in preview" handler
 
   function accountPage() {

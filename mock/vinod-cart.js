@@ -79,7 +79,9 @@
       var p = P[t.handle], v = p.variants[0];
       return { gift: t.label, title: p.title, handle: p.handle, image: v.featured_image || p.images[0], value: cents(v.price) };
     }) : [];
-    return { items: items, count: cj.item_count, sub: sub, disc: disc, total: total, auto: !!c.auto, coupon: c.coupon || null, ev: ev, note: c.note || '', gifts: gifts };
+    var VR = window.VinodRewards, pts = VR && items.length ? VR.redeemFor(total) : 0;   // Vinod Rewards points used (1 point = Rs 1)
+    total -= pts * 100;
+    return { items: items, count: cj.item_count, sub: sub, disc: disc, pts: pts, total: total, auto: !!c.auto, coupon: c.coupon || null, ev: ev, note: c.note || '', gifts: gifts };
   }
   function setQty(line, q) {
     var c = raw(); if (!c.items[line]) return;
@@ -119,13 +121,13 @@
   function off(price, cmp) { return cmp && cmp > price ? Math.round((cmp - price) / cmp * 100) : 0; }
   function rewardsHTML(c) {
     if (!c.items.length) return '';
-    var st = tierState(c.total);
+    var st = tierState(c.total + (c.pts || 0) * 100);   // rewards ladder counts order value before points
     try {
       var prev = +sessionStorage.getItem('vinod_rw_done') || 0;
       if (st.done.length > prev) { var t = st.done[st.done.length - 1]; setTimeout(function () { toast(t.key === 'ship' ? '🚚 Free delivery unlocked!' : '🎁 ' + t.label + ' unlocked – added to your cart'); }, 350); }
       sessionStorage.setItem('vinod_rw_done', st.done.length);
     } catch (e) {}
-    return ladderHTML(c.total);
+    return ladderHTML(c.total + (c.pts || 0) * 100);
   }
   /* the rewards ladder on its own: used in the cart, on product pages and in the variant modal
    * opts.withItem: the total includes the item being viewed, so the message says so */
@@ -231,8 +233,9 @@
       row('Price (' + c.count + ' item' + (c.count === 1 ? '' : 's') + ')', money(mrp)) +
       (mrp - c.sub > 0 ? row('Product discount', '−' + money(mrp - c.sub), 'is-g') : '') +
       (c.disc ? row('Coupon (' + esc(c.coupon) + ')', '−' + money(c.disc), 'is-g') : '') +
+      (c.pts ? row('Vinod Rewards (' + c.pts + ' points)', '−' + money(c.pts * 100), 'is-g') : '') +
       (c.gifts.length ? row('Free gifts (' + c.gifts.length + ')', '<span class="kc-free">FREE</span>') : '') +
-      row('Delivery', c.total >= TIERS[0].at ? '<span class="kc-free">FREE</span>' : 'Calculated at checkout') +
+      row('Delivery', c.total + (c.pts || 0) * 100 >= TIERS[0].at ? '<span class="kc-free">FREE</span>' : 'Calculated at checkout') +
       '<div class="kc-sum-tot"><span>Total amount</span><span>' + money(c.total) + '</span></div><div class="kc-sum-tax">Inclusive of all taxes</div>' +
       (saved > 0 ? '<div class="kc-sum-save">You will save ' + money(saved) + ' on this order</div>' : '') + '</div>';
   }
@@ -273,14 +276,15 @@
     if (!c.items.length) {
       return '<div class="kc-mid kc-has-up">' + side + '<div class="kc-items"><div class="kc-empty kc-empty--wl"><b>Your cart is empty</b><span>Tick an item on the left to move it back here.</span><a href="/collections/all" class="kc-empty-btn">Continue shopping</a></div></div></div>';
     }
-    var saved = c.gifts.reduce(function (a, g) { return a + g.value; }, 0) + c.disc +
+    var saved = c.gifts.reduce(function (a, g) { return a + g.value; }, 0) + c.disc + (c.pts || 0) * 100 +
       c.items.reduce(function (a, it) { return a + (it.compare_at_price > it.price ? (it.compare_at_price - it.price) * it.quantity : 0); }, 0);
     return rewardsHTML(c) + '<div class="kc-mid' + (side ? ' kc-has-up' : '') + '">' + side + '<div class="kc-items">' + linesHTML(c) + '</div></div>' +
       '<div class="kc-foot">' + couponHTML(c) +
       '<div class="kc-note"><button type="button" class="kc-note-t" data-note-toggle aria-expanded="' + (c.note ? 'true' : 'false') + '">' + I.note + '<span>Leave a note with order</span>' + I.chev + '</button>' +
       '<textarea class="kc-note-in" data-note placeholder="Gift message or delivery instructions" aria-label="Order note"' + (c.note ? '' : ' hidden') + '>' + esc(c.note) + '</textarea></div>' +
       summaryHTML(c, saved) +
-      '<div class="kc-pp">' + I.tag + '<span><b>Pay online & save an extra 5%</b> on UPI, cards or netbanking at checkout. Cash on Delivery available.</span></div>' +
+      (window.VinodRewards ? window.VinodRewards.cartHTML(c) : '') +
+      '<div class="kc-pp">' + I.tag + '<span><b>Pay online & save an extra 5%</b> + 2x reward points on UPI, cards or netbanking. Cash on Delivery available.</span></div>' +
       '<div class="kc-ck"><button type="button" class="kc-ck-tot" data-sum-toggle aria-expanded="false" aria-controls="kc-sum"><span class="kc-ck-l">Total <i aria-hidden="true">i</i></span><b>' + money(c.total) + '</b>' +
       (saved > 0 ? '<span class="kc-ck-s">You save ' + money(saved) + '</span>' : '<span class="kc-ck-s is-mut">Tax incl. · view details</span>') + '</button>' +
       '<button type="button" class="kc-ck-btn" data-checkout>' + I.bag + '<span>Checkout</span></button></div></div>';
@@ -340,7 +344,7 @@
     toast('<span class="kc-toast-ok">\u2713</span>Bundle added \u00b7 ' + list.length + ' item' + (list.length > 1 ? 's' : '') + ' in your cart', { first: true });
     return wasOpen;
   }
-  window.KraftCart = { ladder: ladderHTML, cartTotal: function () { return cart().total; }, open: open, close: close, render: render, addMany: addMany, coupons: COUPONS, evalCoupon: evalCoupon, setCoupon: function (code) { setCoupon(code); }, getCoupon: function () { return raw().coupon || null; }, tiers: TIERS, toast: toast };
+  window.KraftCart = { ladder: ladderHTML, cartTotal: function () { var c = cart(); return c.total + (c.pts || 0) * 100; }, payable: function () { return cart().total; }, open: open, close: close, render: render, addMany: addMany, coupons: COUPONS, evalCoupon: evalCoupon, setCoupon: function (code) { setCoupon(code); }, getCoupon: function () { return raw().coupon || null; }, tiers: TIERS, toast: toast };
 
   // route the theme drawer, header cart icons and the variant modal / sticky bar here
   function hijack() {

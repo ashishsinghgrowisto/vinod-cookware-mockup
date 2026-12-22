@@ -69,7 +69,7 @@
     '<a href="/pages/all-categories" data-kfn="cats"' + (path === '/pages/all-categories' ? ' class="is-on" aria-current="page"' : '') + '>' + I.cats + '<span>Categories</span></a>' +
     '<button type="button" data-kfn="search" aria-label="Search">' + I.search + '<span>Search</span></button>' +
     '<button type="button" data-kfn="cart" aria-label="Cart">' + I.cart + '<span>Cart</span><b class="kfn-b" hidden></b></button>' +
-    '<a href="/account/login" data-kfn="acct"' + (/^\/account/.test(path) ? ' class="is-on" aria-current="page"' : '') + '>' + (c ? '<span class="kfn-av" aria-hidden="true">' + String(c.first_name || c.email).charAt(0) + '</span>' : I.user) + '<span>' + (c ? 'My orders' : 'Orders') + '</span></a>';
+    '<a href="' + (c ? '/account' : '/account/login') + '" data-kfn="acct"' + (/^\/account/.test(path) ? ' class="is-on" aria-current="page"' : '') + '>' + (c ? '<span class="kfn-av" aria-hidden="true">' + String(c.first_name || c.email).charAt(0) + '</span>' : I.user) + '<span>' + (c ? 'My orders' : 'Orders') + '</span></a>';
   document.body.appendChild(nav);
 
   function count() {
