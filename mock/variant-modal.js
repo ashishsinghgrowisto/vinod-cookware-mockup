@@ -147,7 +147,7 @@
       '<button type="button" class="kvm__close" data-kvm-close aria-label="Close">' + ICON.close + '</button>' +
       '<div class="kvm__scroll">' +
         '<div class="kvm__top"><div class="kvm__thumb"><img alt=""></div><div class="kvm__head"></div></div>' +
-        '<div class="kvm__body"><div class="kvm__opts"></div>' +
+        '<div class="kvm__body"><div class="kvm__pts" aria-live="polite"></div><div class="kvm__opts"></div>' +
           '<div class="kvm__qtyrow"><div class="kvm__qty" role="group" aria-label="Quantity">' +
             '<button type="button" data-q="-1" aria-label="Decrease quantity">−</button><input type="number" min="1" value="1" aria-label="Quantity">' +
             '<button type="button" data-q="1" aria-label="Increase quantity">+</button></div></div>' +
@@ -285,6 +285,15 @@
       $('.kvm__ship-text').innerHTML = after >= FREE_SHIP ? 'Yay! This order ships <b>free</b>' : 'You\u2019re <b>' + money(FREE_SHIP - after) + '</b> away from free shipping';
       $('.kvm__bar i').style.width = Math.min(100, Math.round(after / FREE_SHIP * 100)) + '%';
     }
+
+    // Vinod Rewards: points this selection earns (x quantity) + what the shopper can do with points
+    var VR = window.VinodRewards, ptsEl = $('.kvm__pts');
+    if (VR && v.available) {
+      var e = VR.earn(price * state.qty), stt = VR.state(), r = VR.rules;
+      ptsEl.innerHTML = '<div class="kr-pdp kvm-kr">' + VR.coin + '<span>Earn <b>' + e.online + ' reward points</b> (₹' + e.online + ') paying online · ' + e.cod + ' on COD<small>' +
+        (stt ? 'You have ' + stt.balance + ' points' + (stt.balance >= r.minRedeem ? ' – use them in the cart' : '') : 'Join free for ' + r.welcome + ' welcome points') +
+        '</small></span><button type="button" data-kr-how>How it works</button></div>';
+    } else ptsEl.innerHTML = '';
 
     // sold out: back-in-stock signup instead of add to cart
     var N = window.KraftNotify, atc = $('.kvm__atc'), sub = N && !v.available ? N.find(v.id) : null;
