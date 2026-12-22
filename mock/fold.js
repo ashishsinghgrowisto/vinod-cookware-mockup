@@ -23,6 +23,11 @@
     'body.kf-pdp media-gallery .product__media-list .product__media-item{max-height:min(44vh,360px)}',
     'body.kf-pdp media-gallery .product__media{padding-top:0!important;height:min(44vh,360px)!important}',
     'body.kf-pdp media-gallery .product__media img{object-fit:contain!important;width:100%!important;height:100%!important;position:absolute;inset:0}',
+    /* rating moved onto the main image, bottom-left: ★4.8 (100) */
+    'body.kf-pdp .kf-gwrap{position:relative}',
+    'body.kf-pdp .product__info-container .shopify-app-block:has(> .jdgm-preview-badge){display:none!important}',
+    'body.kf-pdp .kf-rate{position:absolute;left:24px;bottom:12px;z-index:3;display:inline-flex;align-items:center;gap:3px;padding:4px 9px;border:0;border-radius:999px;background:rgba(255,255,255,.94);box-shadow:0 1px 4px rgba(0,0,0,.18);font:700 13px/1.2 var(--font-body-family,Lato),sans-serif;color:#1a1a1a;cursor:pointer}',
+    'body.kf-pdp .kf-rate b{color:#E7A600;font-size:14px}body.kf-pdp .kf-rate i{font-style:normal;font-weight:500;color:#6b6460}',
     'body.kf-pdp .kf-dots{display:flex;justify-content:center;gap:6px;margin:8px 0 2px}',
     'body.kf-pdp .kf-dots i{width:6px;height:6px;border-radius:50%;background:#e2cfcb;transition:all .2s}',
     'body.kf-pdp .kf-dots i.on{width:18px;border-radius:3px;background:#b71c1c}',
@@ -88,6 +93,21 @@
         var wrap = list.closest('slider-component') || list.parentElement; wrap.parentNode.insertBefore(dots, wrap.nextSibling);
         var upd = function () { var i = Math.round(list.scrollLeft / Math.max(1, list.clientWidth)); [].forEach.call(dots.children, function (d, k) { d.classList.toggle('on', k === Math.min(i, 9)); }); };
         list.addEventListener('scroll', upd, { passive: true }); upd();
+      }
+    }
+
+    // rating badge over the main image (bottom-left); the text rating under the title is hidden
+    var jb = info.querySelector('.jdgm-prev-badge'), gal = document.querySelector('media-gallery slider-component') || (list && list.parentElement);
+    if (jb && gal && !document.querySelector('.kf-rate')) {
+      var avg = parseFloat(jb.getAttribute('data-average-rating')) || 0, cnt = parseInt(jb.getAttribute('data-number-of-reviews'), 10) || 0;
+      if (!avg || !cnt) { var m = (jb.textContent || '').match(/([\d.]+)\s*\/\s*5[^\d]*([\d,]+)/); if (m) { avg = parseFloat(m[1]); cnt = parseInt(m[2].replace(/,/g, ''), 10); } }
+      if (avg && cnt) {
+        gal.classList.add('kf-gwrap');
+        var rb = document.createElement('button'); rb.type = 'button'; rb.className = 'kf-rate';
+        rb.setAttribute('aria-label', 'Rated ' + avg.toFixed(1) + ' out of 5 from ' + cnt + ' reviews. Go to reviews');
+        rb.innerHTML = '<b aria-hidden="true">★</b>' + avg.toFixed(1) + ' <i>(' + cnt + ')</i>';
+        rb.addEventListener('click', function () { var r = document.querySelector('.jdgm-review-widget, #judgeme_product_reviews'); if (r) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+        gal.appendChild(rb);
       }
     }
 
