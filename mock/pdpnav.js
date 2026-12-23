@@ -35,6 +35,7 @@
   function sec(cls) { return first('section.' + cls) || (first('.' + cls) && first('.' + cls).closest('.shopify-section')); }
   var DEFS = [
     ['Overview', function () { return first('media-gallery') && first('media-gallery').closest('.shopify-section'); }],
+    ['Compare', function () { return first('#kcmp'); }],
     ['Sets', function () { return sec('section-related-by-tag-wrapper'); }],
     ['Details', function () { return sec('section-product-tabs-wrapper'); }],
     ['Reels', function () { return first('#vinod-reels'); }],
